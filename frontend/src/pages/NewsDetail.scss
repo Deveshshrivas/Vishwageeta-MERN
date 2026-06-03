@@ -1,0 +1,240 @@
+// ── Tokens ────────────────────────────────────────────────────
+$gold: #ffbf00;
+$orange: #ff7900;
+$orange-dk: #cc6000;
+$cream: #fffbf0;
+$text: #1a1200;
+$white: #ffffff;
+
+.nd-section {
+  padding: 40px 0 72px;
+  background: $cream;
+  min-height: 80vh;
+}
+
+.nd-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: $orange;
+  text-decoration: none;
+  font-size: 0.88rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+  transition: gap 0.2s;
+
+  &:hover {
+    gap: 10px;
+    color: $orange-dk;
+  }
+}
+
+// ── Article ──────────────────────────────────────────────────
+.nd-article {
+  background: #fff;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 2px 16px rgba(0, 0, 0, 0.07);
+}
+
+.nd-hero-img {
+  width: 100%;
+  max-height: 400px;
+  object-fit: cover;
+  display: block;
+}
+
+.nd-article-body {
+  padding: 28px 32px 36px;
+}
+
+.nd-cat-badge {
+  display: inline-block;
+  background: rgba($orange, 0.1);
+  color: $orange-dk;
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 20px;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  margin-bottom: 14px;
+}
+
+.nd-title {
+  font-size: clamp(1.4rem, 3vw, 2rem);
+  font-weight: 800;
+  color: $text;
+  line-height: 1.35;
+  margin-bottom: 14px;
+}
+
+.nd-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.82rem;
+  color: #888;
+  margin-bottom: 18px;
+  flex-wrap: wrap;
+}
+
+.nd-meta-dot {
+  color: #ddd;
+}
+
+.nd-excerpt {
+  font-size: 1.05rem;
+  color: #444;
+  font-style: italic;
+  line-height: 1.7;
+  border-left: 3px solid $orange;
+  padding-left: 16px;
+  margin-bottom: 20px;
+}
+
+.nd-divider {
+  height: 1px;
+  background: #f3f4f6;
+  margin: 20px 0;
+}
+
+.nd-content {
+  font-size: 1rem;
+  color: #374151;
+  line-height: 1.9;
+
+  p {
+    margin-bottom: 18px;
+  }
+}
+
+.nd-tags-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 1px solid #f3f4f6;
+  color: #9ca3af;
+  font-size: 0.8rem;
+}
+
+.nd-tag {
+  background: #f3f4f6 !important;
+  color: #374151 !important;
+  font-size: 0.72rem !important;
+  font-weight: 500 !important;
+  padding: 4px 10px !important;
+  border-radius: 20px !important;
+  border: 1px solid #e5e7eb !important;
+}
+
+// ── Sidebar ───────────────────────────────────────────────────
+.nd-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  position: sticky;
+  top: 80px;
+}
+
+.nd-sidebar-card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+}
+
+.nd-sidebar-heading {
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: $orange-dk;
+  margin-bottom: 14px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.nd-sidebar-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.nd-related-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.nd-related-item {
+  border-bottom: 1px solid #f3f4f6;
+  padding-bottom: 14px;
+
+  &:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+}
+
+.nd-related-link {
+  display: flex;
+  gap: 10px;
+  text-decoration: none;
+  color: inherit;
+  align-items: flex-start;
+
+  &:hover .nd-related-title {
+    color: $orange;
+  }
+}
+
+.nd-related-img {
+  width: 60px;
+  height: 44px;
+  object-fit: cover;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+.nd-related-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.nd-related-title {
+  font-size: 0.83rem;
+  font-weight: 600;
+  color: $text;
+  line-height: 1.4;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  transition: color 0.2s;
+}
+
+.nd-related-date {
+  font-size: 0.72rem;
+  color: #9ca3af;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+@media (max-width: 991px) {
+  .nd-article-body {
+    padding: 20px;
+  }
+  .nd-sidebar {
+    position: static;
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "heroTitle": "Membership Plans",
+  "heroSubtitle": "Join Vishwa Geeta and get access to exclusive books, resources and more",
+  "loading": "Loading…",
+  "noPlans": "No plans available at the moment.",
+  "activeMembership": "You have an active {{plan}} membership.",
+  "validUntil": " valid until {{date}}",
+  "lifetime": "(Lifetime)",
+  "goToDashboard": "Go to Dashboard",
+  "mostPopular": "Most Popular",
+  "getStarted": "Get Started",
+  "currentlyActive": "Currently Active",
+  "benefitsTitle": "Membership Benefits",
+  "benefits": {
+    "books": {
+      "title": "Book Downloads",
+      "desc": "Download all Gita books in PDF format"
+    },
+    "content": {
+      "title": "Exclusive Content",
+      "desc": "Access to exclusive study materials"
+    },
+    "spiritual": {
+      "title": "Spiritual Growth",
+      "desc": "Guided spiritual learning resources"
+    },
+    "community": {
+      "title": "Global Community",
+      "desc": "Connect with members worldwide"
+    }
+  }
+}

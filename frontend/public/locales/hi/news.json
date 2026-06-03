@@ -1,0 +1,12 @@
+{
+  "heroTitle": "ताज़ा समाचार",
+  "heroSubtitle": "हमारी नवीनतम गतिविधियों से अपडेट रहें",
+  "filters": {
+    "searchPlaceholder": "समाचार खोजें...",
+    "allCategories": "सभी श्रेणियाँ"
+  },
+  "count": "{{count}} लेख",
+  "loading": "लोड हो रहा है…",
+  "noNews": "कोई समाचार नहीं मिला।",
+  "readMore": "और पढ़ें"
+}

@@ -1,0 +1,317 @@
+// ── Page Hero ─────────────────────────────────────────────────
+.page-hero {
+  background: linear-gradient(135deg, #cc6000 0%, #ff7900 50%, #ffbf00 100%);
+  padding: 36px 0 32px;
+  text-align: center;
+  color: #fff;
+
+  &__title {
+    font-size: clamp(1.5rem, 3vw, 2.2rem);
+    font-weight: 800;
+    margin-bottom: 8px;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.15);
+  }
+
+  &__subtitle {
+    font-size: 1rem;
+    opacity: 0.85;
+    margin: 0;
+  }
+}
+
+// ── Tokens ────────────────────────────────────────────────────
+$gold: #ffbf00;
+$orange: #ff7900;
+$orange-dk: #cc6000;
+$cream: #fffbf0;
+$text: #1a1200;
+$white: #ffffff;
+
+// ── Page ──────────────────────────────────────────────────────
+.ec-page {
+  background: $cream;
+  min-height: 60vh;
+}
+
+// ── Section header ────────────────────────────────────────────
+.ec-section-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 28px;
+  padding-bottom: 14px;
+  border-bottom: 3px solid;
+
+  h3 {
+    font-size: 1.4rem;
+    font-weight: 900;
+    margin: 0;
+  }
+}
+
+.ec-section-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  flex-shrink: 0;
+}
+
+// ── Card — inset photo style ──────────────────────────────────
+.ec-card {
+  background: #fff;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 2px 14px rgba(0, 0, 0, 0.08);
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  cursor: pointer;
+  transition:
+    transform 0.25s,
+    box-shadow 0.25s;
+
+  &:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.13);
+  }
+}
+
+.ec-card__photo {
+  margin: 8px;
+  border-radius: 14px;
+  overflow: hidden;
+  aspect-ratio: 1 / 1;
+}
+
+.ec-card__photo-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+}
+
+.ec-card__photo-placeholder {
+  width: 100%;
+  height: 100%;
+  min-height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  font-weight: 900;
+  background: linear-gradient(
+    135deg,
+    rgba(255, 191, 0, 0.2),
+    rgba(255, 121, 0, 0.15)
+  );
+  color: var(--accent, #ff7900);
+}
+
+.ec-card__body {
+  padding: 4px 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.ec-card__name {
+  text-align: center;
+  font-size: 1rem;
+  font-weight: 900;
+  color: $text;
+  margin: 0;
+  line-height: 1.3;
+}
+
+.ec-card__role {
+  text-align: center;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.ec-card-footer {
+  display: none;
+}
+
+// ── Empty state ───────────────────────────────────────────────
+.ec-empty {
+  text-align: center;
+  padding: 60px 24px;
+  color: $text;
+
+  .ec-empty-icon {
+    color: rgba($orange, 0.4);
+    display: block;
+    margin: 0 auto 16px;
+  }
+}
+
+// ── Modal ─────────────────────────────────────────────────────
+.ec-modal {
+  border-radius: 20px !important;
+  overflow: hidden;
+  position: relative;
+}
+
+.modal-content:has(.ec-modal) {
+  border-radius: 20px !important;
+  overflow: hidden;
+  border: none;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.18);
+}
+
+.ec-modal-close {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  background: rgba(255, 255, 255, 0.2);
+  border: none;
+  border-radius: 50%;
+  width: 28px;
+  height: 28px;
+  font-size: 0.8rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  font-weight: 700;
+  color: #fff;
+  transition: background 0.2s;
+
+  &:hover {
+    background: rgba(255, 255, 255, 0.35);
+  }
+}
+
+.ec-modal-layout {
+  display: flex;
+  min-height: 240px;
+}
+
+.ec-modal-left {
+  width: 200px;
+  flex-shrink: 0;
+  background: linear-gradient(160deg, var(--accent, #ff7900) 0%, #1a1200 140%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 16px 28px;
+  gap: 10px;
+  text-align: center;
+}
+
+.ec-modal-avatar {
+  .ec-card-avatar-img {
+    width: 96px;
+    height: 96px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center;
+    border: 3px solid rgba(255, 255, 255, 0.5);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+    display: block;
+  }
+
+  .ec-card-avatar-placeholder {
+    width: 96px;
+    height: 96px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.2);
+    color: #fff;
+    font-weight: 900;
+    font-size: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 3px solid rgba(255, 255, 255, 0.4);
+  }
+}
+
+.ec-modal-name {
+  font-size: 1.05rem;
+  font-weight: 900;
+  color: #fff;
+  margin: 0;
+  line-height: 1.3;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
+}
+
+.ec-modal-role {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.85);
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  padding: 3px 12px;
+  border-radius: 20px;
+  display: inline-block;
+}
+
+.ec-modal-category {
+  font-size: 0.65rem;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.55);
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+}
+
+.ec-modal-right {
+  flex: 1;
+  padding: 28px 24px;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 14px;
+}
+
+.ec-modal-bio {
+  font-size: 0.95rem;
+  color: $text;
+  line-height: 1.8;
+  margin: 0;
+}
+
+.ec-modal-contact {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(0, 0, 0, 0.07);
+}
+
+.ec-modal-contact-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: $text;
+  text-decoration: none;
+}
+
+.ec-modal-contact-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+// ── Responsive ────────────────────────────────────────────────
+@media (max-width: 500px) {
+  .ec-modal-layout {
+    flex-direction: column;
+  }
+  .ec-modal-left {
+    width: 100%;
+    padding: 24px 16px;
+  }
+}

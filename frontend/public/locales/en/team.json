@@ -1,0 +1,28 @@
+{
+  "heroTitle": "Our Team",
+  "heroSubtitle": "State-wise coordinators spreading the wisdom of Bhagavad Gita",
+  "filters": {
+    "searchLabel": "Search",
+    "searchPlaceholder": "Search by name, centre, state, mobile...",
+    "allRegions": "— Select Region —",
+    "stateLabel": "Filter by State",
+    "allStates": "— Select State —",
+    "designationLabel": "Filter by Designation",
+    "allDesignations": "All Designations",
+    "found": "{{count}} found"
+  },
+  "table": {
+    "sl": "SL.",
+    "state": "State",
+    "centre": "Centre",
+    "contactPerson": "Contact Person",
+    "designation": "Designation",
+    "mobile": "Mobile",
+    "address": "Address",
+    "loading": "Loading…",
+    "noRecords": "No records found."
+  },
+  "pagination": {
+    "showing": "Showing {{from}}–{{to}} of {{total}} records"
+  }
+}

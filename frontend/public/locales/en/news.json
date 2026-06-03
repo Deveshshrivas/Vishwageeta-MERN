@@ -1,0 +1,13 @@
+{
+  "heroTitle": "Latest News",
+  "heroSubtitle": "Stay updated with our latest activities",
+  "filters": {
+    "searchPlaceholder": "Search news...",
+    "allCategories": "All Categories"
+  },
+  "count": "{{count}} article",
+  "count_plural": "{{count}} articles",
+  "loading": "Loading…",
+  "noNews": "No news found.",
+  "readMore": "Read More"
+}

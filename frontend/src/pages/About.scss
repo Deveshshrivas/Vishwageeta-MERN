@@ -1,0 +1,478 @@
+@use 'sass:list';
+
+// ── Page Hero ─────────────────────────────────────────────────
+.page-hero {
+  background: linear-gradient(135deg, #cc6000 0%, #ff7900 50%, #ffbf00 100%);
+  padding: 36px 0 32px;
+  text-align: center;
+  color: #fff;
+
+  &__title {
+    font-size: clamp(1.5rem, 3vw, 2.2rem);
+    font-weight: 800;
+    margin-bottom: 8px;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.15);
+  }
+
+  &__subtitle {
+    font-size: 1rem;
+    opacity: 0.85;
+    margin: 0;
+  }
+}
+
+// ── Tokens ────────────────────────────────────────────────────
+$gold: #ffbf00;
+$orange: #ff7900;
+$orange-dk: #cc6000;
+$cream: #fffbf0;
+$cream-dk: #fff3cc;
+$text: #1a1200;
+$muted: #6b5c2e;
+$white: #ffffff;
+
+// ── Sections ──────────────────────────────────────────────────
+.about-section {
+  padding: 60px 0;
+}
+
+.about-intro-section {
+  background: $cream;
+}
+
+.about-founding-section {
+  background: $cream-dk;
+}
+
+.about-objectives-section {
+  background: #f9f6ee;
+}
+
+.about-training-section {
+  background: $cream;
+}
+
+// ── Labels & Titles ───────────────────────────────────────────
+.about-section-label {
+  display: inline-block;
+  background: linear-gradient(135deg, $gold, $orange);
+  color: $text;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 4px 14px;
+  border-radius: 20px;
+  margin-bottom: 12px;
+}
+
+.about-section-title {
+  font-size: 1.9rem;
+  font-weight: 800;
+  color: $text;
+  margin-bottom: 20px;
+  line-height: 1.3;
+}
+
+.about-body-text {
+  font-size: 1rem;
+  color: #444;
+  line-height: 1.85;
+  margin-bottom: 14px;
+}
+
+// ── Shloka ────────────────────────────────────────────────────
+.about-shloka {
+  text-align: center;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: $orange-dk;
+  font-style: italic;
+  margin-bottom: 36px;
+  padding: 16px 24px;
+  border-left: 4px solid $orange;
+  background: linear-gradient(90deg, rgba($gold, 0.25), rgba($gold, 0.05));
+  border-radius: 0 8px 8px 0;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+// ── Founding Card ─────────────────────────────────────────────
+.about-founding-card {
+  background: $white;
+  border-radius: 14px;
+  padding: 32px 36px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.07);
+  border-left: 5px solid $orange;
+}
+
+.about-highlight-box {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  background: linear-gradient(90deg, rgba($gold, 0.3), rgba($gold, 0.08));
+  border-radius: 10px;
+  padding: 18px 22px;
+  margin: 18px 0;
+  font-size: 0.97rem;
+  color: #333;
+  line-height: 1.75;
+}
+
+.highlight-icon {
+  font-size: 1.8rem;
+  flex-shrink: 0;
+  margin-top: 2px;
+  color: $orange;
+  display: flex;
+  align-items: center;
+}
+
+// ── Org Levels ────────────────────────────────────────────────
+.about-org-levels {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.org-level-chip {
+  background: linear-gradient(135deg, $gold, $orange);
+  color: $text;
+  font-size: 0.88rem;
+  font-weight: 700;
+  padding: 7px 20px;
+  border-radius: 25px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+// ── Objectives Grid ───────────────────────────────────────────
+.about-objectives-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 16px;
+  margin-top: 28px;
+}
+
+.objective-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 18px 20px 18px 22px;
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.07);
+  border-left: 4px solid var(--obj-color, #ff7900);
+  transition:
+    transform 0.2s,
+    box-shadow 0.2s;
+
+  &:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.13);
+  }
+}
+
+.objective-card__icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: var(--obj-color, #ff7900);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  flex-shrink: 0;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+}
+
+.objective-text {
+  font-size: 0.9rem;
+  color: #444;
+  line-height: 1.7;
+  margin: 0;
+  padding-top: 8px;
+}
+
+// ── Training Grid ─────────────────────────────────────────────
+$training-colors: (
+  1: (#8e24aa,
+    #d81b60,
+  ),
+  2: (#ff7900,
+    #ffbf00,
+  ),
+  3: (#1e88e5,
+    #00acc1,
+  ),
+  4: (#f4511e,
+    #ff7900,
+  ),
+  5: (#e53935,
+    #f4511e,
+  ),
+  6: (#00897b,
+    #43a047,
+  ),
+  7: (#3949ab,
+    #1e88e5,
+  ),
+  8: (#d81b60,
+    #8e24aa,
+  ),
+  9: (#43a047,
+    #00897b,
+  ),
+  10: (#ff7900,
+    #e53935,
+  ),
+  11: (#6d4c41,
+    #a1887f,
+  ),
+  12: (#00695c,
+    #1e88e5,
+  ),
+);
+
+.about-training-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 16px;
+  margin-top: 28px;
+}
+
+.training-card {
+  border-radius: 14px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+  transition:
+    transform 0.2s,
+    box-shadow 0.2s;
+
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.16);
+  }
+
+  @each $n, $colors in $training-colors {
+    &:nth-child(#{$n}) .training-card__header {
+      background: linear-gradient(135deg, list.nth($colors, 1), list.nth($colors, 2));
+    }
+  }
+}
+
+.training-card__header {
+  width: 100%;
+  padding: 20px 14px 16px;
+  background: linear-gradient(135deg, $orange, $gold);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.training-card__body {
+  background: #fff;
+  padding: 12px 12px 16px;
+  width: 100%;
+}
+
+.training-icon {
+  font-size: 1.8rem;
+  color: #fff;
+  display: flex;
+  align-items: center;
+}
+
+.training-name {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: $text;
+  line-height: 1.4;
+}
+
+// ── Responsive ────────────────────────────────────────────────
+@media (max-width: 768px) {
+  .about-section-title {
+    font-size: 1.5rem;
+  }
+
+  .about-objectives-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-founding-card {
+    padding: 22px 18px;
+  }
+
+  .about-shloka {
+    font-size: 1rem;
+  }
+
+  .about-training-grid {
+    grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+  }
+}
+
+// ── Objectives List ───────────────────────────────────────────
+.about-objectives-list {
+  margin-top: 24px;
+  padding-left: 24px;
+
+  .about-objectives-list__item {
+    font-size: 1.1rem;
+    font-weight: 300;
+    color: #000;
+    line-height: 1.5;
+    margin-bottom: 14px;
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .about-objectives-list__item {
+      font-size: 1rem;
+      font-weight: 300;
+    }
+  }
+}
+
+// ── Work Plan Section ─────────────────────────────────────────
+.about-workplan-section {
+  background: #fafafa;
+}
+
+.workplan-table-wrap {
+  margin-top: 1.5rem;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 16px rgba(0, 0, 0, 0.07);
+  border: 1px solid #e8e0d5;
+}
+
+.workplan-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  font-size: 0.88rem;
+
+  thead tr {
+    background: linear-gradient(135deg, $orange, $gold);
+    color: #fff;
+  }
+
+  th {
+    padding: 12px 16px;
+    font-weight: 700;
+    font-size: 0.8rem;
+    letter-spacing: 0.04em;
+    text-align: left;
+    white-space: nowrap;
+  }
+
+  tbody tr {
+    border-bottom: 1px solid #f0ebe3;
+    transition: background 0.15s;
+
+    &:last-child {
+      border-bottom: none;
+    }
+
+    &:hover {
+      background: #fff8f2;
+    }
+
+    &:nth-child(even) {
+      background: #fdf9f5;
+    }
+
+    &:nth-child(even):hover {
+      background: #fff3e8;
+    }
+  }
+
+  td {
+    padding: 11px 16px;
+    vertical-align: middle;
+    color: #3a2a10;
+  }
+
+  &__num {
+    color: #aaa;
+    font-size: 0.78rem;
+    font-weight: 600;
+    text-align: center;
+  }
+
+  &__year {
+    display: inline-block;
+    background: #fff3e0;
+    color: $orange;
+    font-weight: 800;
+    font-size: 0.78rem;
+    padding: 3px 10px;
+    border-radius: 20px;
+    white-space: nowrap;
+  }
+
+  &__title {
+    font-weight: 700;
+    color: #2c2c2c;
+    line-height: 1.4;
+  }
+
+  &__desc {
+    color: #666;
+    font-size: 0.82rem;
+    max-width: 320px;
+  }
+
+  &__icon {
+    font-size: 1.3rem;
+    text-align: center;
+  }
+
+  &__btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 5px 12px;
+    background: linear-gradient(135deg, $orange, $gold);
+    color: #fff;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: opacity 0.15s;
+
+    &:hover {
+      opacity: 0.85;
+      color: #fff;
+    }
+  }
+
+  &__na {
+    color: #ccc;
+    font-size: 0.85rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .workplan-table-wrap {
+    overflow-x: auto;
+  }
+
+  .workplan-table {
+    min-width: 560px;
+  }
+}

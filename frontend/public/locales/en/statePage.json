@@ -1,0 +1,37 @@
+{
+  "notFound": "State not found",
+  "backHome": "← Back to Home",
+  "subtitle": "Contacts & Events",
+  "breadcrumbHome": "Home",
+  "infoTitle": "Spreading Gita Wisdom Across India",
+  "infoDesc": "Vishwa Geeta Pratishthan works across all states of India to spread the timeless teachings of Shrimad Bhagavad Gita through education, events, Sanskrit learning, and community outreach. Our network of coordinators and centres ensures every region is connected to this spiritual mission.",
+  "chips": {
+    "gitaEducation": "Gita Education",
+    "stateCentres": "State Centres",
+    "onlineClasses": "Online Classes",
+    "freeOfCost": "Free of Cost"
+  },
+  "teamContacts": "Team Contacts",
+  "noContacts": "No contacts found.",
+  "eventsIn": "Events",
+  "noEvents": "No events found.",
+  "table": {
+    "sl": "SL.",
+    "state": "State",
+    "centre": "Centre",
+    "contactPerson": "Contact Person",
+    "designation": "Designation",
+    "mobile": "Mobile",
+    "address": "Address"
+  },
+  "records": "{{count}} record(s)",
+  "preview": "Preview",
+  "modal": {
+    "date": "Date",
+    "time": "Time",
+    "location": "Location",
+    "region": "Region",
+    "state": "State",
+    "joinMore": "Join / More Info →"
+  }
+}

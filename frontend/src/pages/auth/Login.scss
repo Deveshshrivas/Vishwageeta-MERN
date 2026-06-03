@@ -1,0 +1,299 @@
+.ma-page {
+  min-height: calc(100vh - 140px);
+  background: #fffbf0;
+  display: flex;
+  align-items: center;
+  padding: 40px 0 60px;
+  position: relative;
+  overflow: hidden;
+
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: radial-gradient(
+      circle,
+      rgba(255, 121, 0, 0.18) 1.5px,
+      transparent 1.5px
+    );
+    background-size: 28px 28px;
+    animation: polkaDrift 20s linear infinite;
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: radial-gradient(
+      circle,
+      rgba(255, 191, 0, 0.13) 1px,
+      transparent 1px
+    );
+    background-size: 48px 48px;
+    background-position: 14px 14px;
+    animation: polkaDrift 32s linear infinite reverse;
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  > * {
+    position: relative;
+    z-index: 1;
+  }
+}
+
+@keyframes polkaDrift {
+  from {
+    background-position: 0 0;
+  }
+  to {
+    background-position: 56px 56px;
+  }
+}
+
+.ma-row {
+  max-width: 480px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+// ── Card ──
+.ma-right {
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 8px 40px rgba(204, 96, 0, 0.12);
+  border: 1px solid #ffe0b2;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+// ── Tabs ──
+.ma-tabs {
+  display: flex;
+  border-bottom: 2px solid #fff3e0;
+  background: #fff8f0;
+}
+
+.ma-tab {
+  flex: 1;
+  padding: 14px;
+  background: none;
+  border: none;
+  font-weight: 700;
+  font-size: 0.92rem;
+  color: #aaa;
+  cursor: pointer;
+  transition: all 0.25s;
+  position: relative;
+  letter-spacing: 0.3px;
+
+  &::after {
+    content: "";
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: #ff7900;
+    transform: scaleX(0);
+    transition: transform 0.25s;
+  }
+
+  &.active {
+    color: #ff7900;
+    background: #fff;
+
+    &::after {
+      transform: scaleX(1);
+    }
+  }
+}
+
+// ── Form area ──
+.ma-form-area {
+  padding: 28px 32px;
+  flex: 1;
+  overflow-y: auto;
+}
+
+.ma-form-title {
+  font-weight: 800;
+  color: #1a1200;
+  margin-bottom: 4px;
+  font-size: 1.2rem;
+}
+
+.ma-form-subtitle {
+  color: #888;
+  font-size: 0.82rem;
+  margin-bottom: 20px;
+}
+
+.ma-label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #444;
+  margin-bottom: 5px;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+// ── Input with icon ──
+.ma-input-wrap {
+  position: relative;
+}
+
+.ma-input-icon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #ff7900;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.ma-input {
+  border-radius: 10px !important;
+  border: 1.5px solid #ffe0b2 !important;
+  background: #fffbf0 !important;
+  transition:
+    border-color 0.2s,
+    box-shadow 0.2s !important;
+  font-size: 0.92rem !important;
+
+  &:focus {
+    border-color: #ff7900 !important;
+    box-shadow: 0 0 0 3px rgba(255, 121, 0, 0.1) !important;
+    background: #fff !important;
+  }
+}
+
+.ma-eye-btn {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #bbb;
+  padding: 0;
+  z-index: 1;
+  transition: color 0.2s;
+
+  &:hover {
+    color: #ff7900;
+  }
+}
+
+// ── Info box ──
+.ma-info-box {
+  background: #fff3e0;
+  border-radius: 10px;
+  padding: 12px 16px;
+  font-size: 0.85rem;
+  color: #cc6000;
+  border: 1px solid #ffe0b2;
+}
+
+// ── Link button ──
+.ma-link {
+  background: none;
+  border: none;
+  color: #ff7900;
+  font-size: 0.82rem;
+  cursor: pointer;
+  padding: 0;
+  font-weight: 600;
+  transition: color 0.2s;
+
+  &:hover {
+    color: #cc6000;
+    text-decoration: underline;
+  }
+  &:disabled {
+    color: #aaa;
+    cursor: not-allowed;
+  }
+}
+
+// ── Animation ──
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.ma-animate-in {
+  animation: fadeSlideUp 0.3s ease;
+}
+
+// ── Responsive ──
+@media (max-width: 575px) {
+  .ma-page {
+    padding: 16px 12px 40px;
+    align-items: flex-start;
+  }
+  .ma-form-area {
+    padding: 20px 18px;
+  }
+  .ma-right {
+    border-radius: 14px;
+  }
+}
+
+// ── Field error message ──
+.ma-field-error {
+  display: block;
+  font-size: 0.75rem;
+  color: #dc3545;
+  margin-top: 4px;
+  font-weight: 500;
+}
+
+// ── Invalid input border ──
+.ma-input.is-invalid {
+  border-color: #dc3545 !important;
+  box-shadow: none !important;
+
+  &:focus {
+    border-color: #dc3545 !important;
+    box-shadow: 0 0 0 3px rgba(220, 53, 69, 0.12) !important;
+  }
+}
+
+// ── InputGroup addon ──
+.ma-input-addon {
+  background: #fff8f0;
+  border-color: #ffe0b2;
+  color: #ff7900;
+
+  &.login-eye-addon {
+    color: #aaa;
+    &:hover {
+      color: #ff7900;
+    }
+  }
+}
+
+// Keep Form.Control inside InputGroup styled consistently
+.input-group .form-control {
+  border-color: #ffe0b2;
+  background: #fffbf0;
+  font-size: 0.92rem;
+
+  &:focus {
+    border-color: #ff7900;
+    box-shadow: 0 0 0 3px rgba(255, 121, 0, 0.1);
+    background: #fff;
+  }
+}

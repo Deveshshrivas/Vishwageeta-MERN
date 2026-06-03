@@ -1,0 +1,45 @@
+{
+  "heroTitle": "संपर्क करें",
+  "heroSubtitle": "हम आपसे सुनना चाहते हैं",
+  "infoCards": {
+    "address": "हमारा पता",
+    "phone": "फोन",
+    "email": "ईमेल"
+  },
+  "form": {
+    "title": "हमें संदेश भेजें",
+    "subtitle": "फॉर्म भरें और हमारी टीम 24 घंटे के भीतर आपसे संपर्क करेगी।",
+    "fullName": "पूरा नाम *",
+    "fullNamePlaceholder": "आपका पूरा नाम",
+    "emailAddress": "ईमेल पता *",
+    "emailPlaceholder": "your@email.com",
+    "phoneNumber": "फोन नंबर",
+    "phonePlaceholder": "+91 XXXXX XXXXX",
+    "subject": "विषय *",
+    "subjectPlaceholder": "विषय चुनें",
+    "subjects": {
+      "generalInquiry": "सामान्य पूछताछ",
+      "membership": "सदस्यता",
+      "donation": "दान",
+      "geetaExam": "गीता परीक्षा",
+      "technicalSupport": "तकनीकी सहायता",
+      "refundRequest": "वापसी अनुरोध",
+      "other": "अन्य"
+    },
+    "message": "संदेश *",
+    "messagePlaceholder": "यहाँ अपना संदेश लिखें...",
+    "sendBtn": "संदेश भेजें"
+  },
+  "success": {
+    "emoji": "🙏",
+    "title": "संपर्क करने के लिए धन्यवाद!",
+    "text": "हमें आपका संदेश मिल गया है और हम जल्द ही जवाब देंगे।",
+    "sendAnother": "एक और संदेश भेजें"
+  },
+  "sidebar": {
+    "followUs": "हमें फॉलो करें",
+    "quickLinks": "त्वरित लिंक",
+    "privacyPolicy": "गोपनीयता नीति",
+    "termsConditions": "नियम एवं शर्तें"
+  }
+}

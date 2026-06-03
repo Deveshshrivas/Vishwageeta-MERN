@@ -1,0 +1,149 @@
+@use "sass:color";
+
+.donation-slip-actions {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+  justify-content: flex-end;
+
+  .btn-print {
+    background: #007d6f;
+    border: none;
+    color: white;
+
+    &:hover {
+      background: color.adjust(#007d6f, $lightness: -8%);
+    }
+  }
+}
+
+.slip {
+  max-width: 620px;
+  margin: 0 auto;
+  border: 2px solid #007d6f;
+  border-radius: 12px;
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+
+  &-header {
+    background: linear-gradient(135deg, #007d6f, #6b2c91);
+    color: white;
+    padding: 24px 28px;
+    text-align: center;
+
+    .slip-logo {
+      width: 64px;
+      height: 64px;
+      object-fit: contain;
+      margin-bottom: 10px;
+      border-radius: 50%;
+      background: white;
+      padding: 4px;
+    }
+
+    h2 {
+      margin: 0 0 4px;
+      font-size: 1.2rem;
+      font-weight: 700;
+    }
+
+    p {
+      margin: 0;
+      font-size: 0.82rem;
+      opacity: 0.9;
+    }
+  }
+
+  &-body {
+    padding: 24px 28px;
+
+    .receipt-no {
+      background: #fff3e0;
+      border: 1px dashed #007d6f;
+      border-radius: 8px;
+      padding: 10px 16px;
+      text-align: center;
+      margin-bottom: 20px;
+
+      .receipt-label {
+        font-size: 0.78rem;
+        color: #888;
+        margin-bottom: 2px;
+      }
+
+      .receipt-value {
+        font-size: 1.1rem;
+        font-weight: 700;
+        color: #007d6f;
+        letter-spacing: 1px;
+      }
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+
+      td {
+        padding: 8px 4px;
+        border-bottom: 1px solid #f0f0f0;
+        font-size: 0.9rem;
+
+        &:first-child {
+          color: #666;
+          width: 40%;
+        }
+
+        &:last-child {
+          font-weight: 600;
+        }
+      }
+
+      .amount-row td {
+        padding: 12px 4px;
+        font-size: 1.05rem;
+        font-weight: 700;
+        color: #007d6f;
+
+        &:last-child {
+          font-size: 1.2rem;
+        }
+      }
+
+      .txn-id td:last-child {
+        font-size: 0.82rem;
+      }
+
+      .capitalize td:last-child {
+        text-transform: capitalize;
+      }
+    }
+
+    .payment-stamp {
+      text-align: center;
+      margin-top: 16px;
+
+      span {
+        display: inline-block;
+        border: 2px solid #27ae60;
+        color: #27ae60;
+        border-radius: 6px;
+        padding: 4px 18px;
+        font-weight: 700;
+        font-size: 0.9rem;
+      }
+    }
+  }
+
+  &-footer {
+    background: #f9f9f9;
+    padding: 14px 28px;
+    text-align: center;
+    font-size: 0.78rem;
+    color: #888;
+    border-top: 1px solid #eee;
+
+    p {
+      margin: 0 0 4px;
+    }
+  }
+}

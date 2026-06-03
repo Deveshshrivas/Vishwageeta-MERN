@@ -1,0 +1,23 @@
+{
+  "heroTitle": "Donate Us",
+  "whyDonate": "Why Donate?",
+  "bankDetails": {
+    "title": "Bank Account Details",
+    "subtitle": "Donate directly via NEFT / RTGS / IMPS",
+    "accountHolder": "Account Holder",
+    "bank": "Bank",
+    "branch": "Branch",
+    "accountType": "Account Type",
+    "accountNumber": "Account Number",
+    "ifsc": "IFSC Code"
+  },
+  "participation": {
+    "badge": "🙏 Vishwa Geeta Pratishthanam",
+    "title": "Your Participation",
+    "subtitle": "You can participate in this sacred mission in the following various ways"
+  },
+  "quote": {
+    "verse": "\"यज्ञदानतपःकर्म न त्याज्यं कार्यमेव तत्।\"",
+    "ref": "— Bhagavad Gita 18.5 — Acts of sacrifice, charity and penance should never be abandoned."
+  }
+}

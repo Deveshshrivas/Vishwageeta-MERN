@@ -1,0 +1,186 @@
+:root {
+  --primary: #007d6f;
+  --primary-dark: #005a50;
+  --teal: #00a896;
+  --teal-dark: #007d6f;
+  --cream: #fdebd0;
+  --salmon: #f4a27a;
+  --text: #2a2a2a;
+  --gold: #d4a017;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Karma", serif;
+  font-weight: 300;
+  font-style: normal;
+  background-color: var(--cream);
+  color: var(--text);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Karma", serif;
+  color: var(--teal-dark);
+}
+
+.btn-primary {
+  background-color: var(--primary);
+  border-color: var(--primary);
+
+  &:hover {
+    background-color: var(--primary-dark);
+    border-color: var(--primary-dark);
+  }
+}
+
+.text-saffron {
+  color: var(--primary);
+}
+.text-gold {
+  color: var(--gold);
+}
+.bg-saffron {
+  background-color: var(--primary);
+}
+.bg-cream {
+  background-color: var(--cream);
+}
+
+// Navbar
+.navbar {
+  background-color: white;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand {
+  font-family: "Tiro Devanagari Sanskrit", serif;
+  font-size: 1.5rem;
+  color: var(--teal-dark) !important;
+  font-weight: bold;
+}
+
+.nav-link {
+  color: #333 !important;
+  font-weight: 500;
+  margin: 0 10px;
+  transition: color 0.3s;
+
+  &:hover {
+    color: var(--primary) !important;
+  }
+}
+
+// Hero Banner
+.hero-banner {
+  height: 500px;
+  overflow: hidden;
+}
+
+.hero-slide {
+  height: 500px;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4);
+  }
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  color: white;
+  text-align: center;
+}
+
+// Stats Counter
+.stats-section {
+  background: #007d6f;
+  color: white;
+  padding: 40px 0;
+}
+
+.stat-item {
+  text-align: center;
+}
+.stat-number {
+  font-size: 2.5rem;
+  font-weight: bold;
+  font-family: "Tiro Devanagari Sanskrit", serif;
+}
+.stat-label {
+  font-size: 1rem;
+  margin-top: 5px;
+}
+
+// Cards
+.card {
+  border: none;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition:
+    transform 0.3s,
+    box-shadow 0.3s;
+  margin-bottom: 30px;
+  background: #fff;
+
+  &:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  }
+}
+
+.card-img-top {
+  border-radius: 10px 10px 0 0;
+  height: 200px;
+  object-fit: cover;
+}
+
+// Footer
+.footer {
+  background-color: #003d36;
+  color: white;
+  padding: 40px 0 20px;
+
+  h5 {
+    color: var(--salmon);
+    margin-bottom: 20px;
+  }
+
+  a {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s;
+    &:hover {
+      color: var(--salmon);
+    }
+  }
+}
+
+// Responsive
+@media (max-width: 768px) {
+  .hero-banner,
+  .hero-slide {
+    height: 300px;
+  }
+  .stat-number {
+    font-size: 2rem;
+  }
+}

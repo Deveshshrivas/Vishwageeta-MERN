@@ -1,0 +1,25 @@
+{
+  "tagline": "Spreading the divine teachings of Bhagavad Gita across India and internationally. Join us in our spiritual journey towards enlightenment.",
+  "quickLinks": "Quick Links",
+  "ourServices": "Our Services",
+  "contactInfo": "Contact Info",
+  "address": "123 Spiritual Avenue, New Delhi, India - 110001",
+  "copyright": "Copyright © {{year}} Vishwageeta. All Rights Reserved.",
+  "privacyPolicy": "Privacy Policy",
+  "termsConditions": "Terms & Conditions",
+  "contactUs": "Contact Us",
+  "adminLogin": "Admin Login",
+  "links": {
+    "home": "Home",
+    "aboutUs": "About Us",
+    "events": "Events",
+    "geetaEducation": "Geeta Education",
+    "gallery": "Gallery",
+    "contact": "Contact",
+    "donations": "Donations",
+    "spiritualEvents": "Spiritual Events",
+    "photoGallery": "Photo Gallery",
+    "videos": "Videos",
+    "ourTeam": "Our Team"
+  }
+}

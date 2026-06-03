@@ -1,0 +1,28 @@
+{
+  "heroTitle": "हमारी टीम",
+  "heroSubtitle": "भगवद गीता के ज्ञान का प्रसार करने वाले राज्यवार समन्वयक",
+  "filters": {
+    "searchLabel": "खोजें",
+    "searchPlaceholder": "नाम, केंद्र, राज्य, मोबाइल से खोजें...",
+    "allRegions": "— क्षेत्र चुनें —",
+    "stateLabel": "राज्य से फ़िल्टर करें",
+    "allStates": "— राज्य चुनें —",
+    "designationLabel": "पदनाम से फ़िल्टर करें",
+    "allDesignations": "सभी पदनाम",
+    "found": "{{count}} मिले"
+  },
+  "table": {
+    "sl": "क्र.",
+    "state": "राज्य",
+    "centre": "केंद्र",
+    "contactPerson": "संपर्क व्यक्ति",
+    "designation": "पदनाम",
+    "mobile": "मोबाइल",
+    "address": "पता",
+    "loading": "लोड हो रहा है…",
+    "noRecords": "कोई रिकॉर्ड नहीं मिला।"
+  },
+  "pagination": {
+    "showing": "{{from}}–{{to}} दिखाए जा रहे हैं, कुल {{total}} रिकॉर्ड"
+  }
+}

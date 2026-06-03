@@ -1,0 +1,45 @@
+{
+  "heroTitle": "सम्पर्कं कुरु",
+  "heroSubtitle": "वयं भवतः श्रोतुम् इच्छामः",
+  "infoCards": {
+    "address": "अस्माकं पता",
+    "phone": "दूरभाषः",
+    "email": "विद्युत्पत्रम्"
+  },
+  "form": {
+    "title": "अस्मभ्यं संदेशं प्रेषयतु",
+    "subtitle": "प्रपत्रं पूरयतु, अस्माकं दलं 24 घण्टाभ्यन्तरे भवता सह सम्पर्कं करिष्यति।",
+    "fullName": "पूर्णनाम *",
+    "fullNamePlaceholder": "भवतः पूर्णनाम",
+    "emailAddress": "विद्युत्पत्रपता *",
+    "emailPlaceholder": "your@email.com",
+    "phoneNumber": "दूरभाषसंख्या",
+    "phonePlaceholder": "+91 XXXXX XXXXX",
+    "subject": "विषयः *",
+    "subjectPlaceholder": "विषयं चिनोतु",
+    "subjects": {
+      "generalInquiry": "सामान्यजिज्ञासा",
+      "membership": "सदस्यता",
+      "donation": "दानम्",
+      "geetaExam": "गीतापरीक्षा",
+      "technicalSupport": "तकनीकीसहायता",
+      "refundRequest": "प्रत्यावर्तनअनुरोधः",
+      "other": "अन्यत्"
+    },
+    "message": "संदेशः *",
+    "messagePlaceholder": "अत्र स्वसंदेशं लिखतु...",
+    "sendBtn": "संदेशं प्रेषयतु"
+  },
+  "success": {
+    "emoji": "🙏",
+    "title": "सम्पर्कस्य कृते धन्यवादः!",
+    "text": "अस्माभिः भवतः संदेशः प्राप्तः, वयं शीघ्रमेव उत्तरं दास्यामः।",
+    "sendAnother": "अन्यं संदेशं प्रेषयतु"
+  },
+  "sidebar": {
+    "followUs": "अस्मान् अनुसरतु",
+    "quickLinks": "त्वरितसंयोजनानि",
+    "privacyPolicy": "गोपनीयतानीतिः",
+    "termsConditions": "नियमाः एवं शर्ताः"
+  }
+}

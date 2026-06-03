@@ -1,0 +1,96 @@
+.ms-stepper {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0;
+  margin-bottom: 40px;
+  padding: 0 8px;
+}
+
+.ms-step-wrap {
+  display: flex;
+  align-items: center;
+}
+
+.ms-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  min-width: 72px;
+
+  .ms-circle {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: 2px solid #d0d0d0;
+    background: #fff;
+    color: #aaa;
+    font-size: 0.85rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s;
+  }
+
+  .ms-label {
+    font-size: 0.68rem;
+    color: #aaa;
+    text-align: center;
+    font-weight: 500;
+    white-space: nowrap;
+    transition: color 0.3s;
+  }
+
+  &.active {
+    .ms-circle {
+      border-color: #6b2c91;
+      background: #6b2c91;
+      color: #fff;
+      box-shadow: 0 0 0 4px rgba(107, 44, 145, 0.15);
+    }
+    .ms-label {
+      color: #6b2c91;
+      font-weight: 700;
+    }
+  }
+
+  &.done {
+    .ms-circle {
+      border-color: #27ae60;
+      background: #27ae60;
+      color: #fff;
+    }
+    .ms-label {
+      color: #27ae60;
+    }
+  }
+}
+
+.ms-connector {
+  width: 40px;
+  height: 2px;
+  background: #e0e0e0;
+  margin: 0 2px;
+  margin-bottom: 22px;
+  flex-shrink: 0;
+  transition: background 0.3s;
+
+  &.done {
+    background: #27ae60;
+  }
+}
+
+@media (max-width: 576px) {
+  .ms-connector {
+    width: 16px;
+  }
+  .ms-step {
+    min-width: 52px;
+  }
+  .ms-label {
+    font-size: 0.6rem;
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "heroTitle": "Geeta Examination",
+  "heroSubtitle": "Appear in the Shrimad Bhagavad Gita examination at all levels and obtain a certificate to demonstrate your knowledge of Gita, Sanskrit and Vedic literature.",
+  "infoCards": {
+    "knowledge": {
+      "title": "Gita Knowledge",
+      "desc": "Test your understanding of Bhagavad Gita"
+    },
+    "certificate": {
+      "title": "Earn Certificate",
+      "desc": "Receive a certificate upon passing"
+    },
+    "online": {
+      "title": "Online Exam",
+      "desc": "Appear from anywhere, anytime"
+    },
+    "results": {
+      "title": "Instant Results",
+      "desc": "View your score immediately after submission"
+    }
+  },
+  "section": {
+    "title": "Available Exams",
+    "subtitle": "Browse and register for upcoming Geeta examinations"
+  },
+  "table": {
+    "no": "#",
+    "examName": "Exam Name",
+    "fee": "Exam Fee",
+    "actions": "Actions",
+    "duration": "Duration",
+    "start": "Start",
+    "passingPercentage": "Passing Percentage",
+    "about": "About",
+    "instructions": "Instructions",
+    "minutes": "min",
+    "apply": "Apply"
+  },
+  "loading": "Loading…",
+  "noExams": {
+    "title": "No exams available at the moment",
+    "subtitle": "Check back soon for upcoming Geeta examinations."
+  },
+  "cta": {
+    "title": "Ready to test your Gita knowledge?",
+    "subtitle": "Login or create an account to register for an exam and earn your certificate.",
+    "loginBtn": "Login & Register",
+    "classesBtn": "View Gita Classes"
+  }
+}

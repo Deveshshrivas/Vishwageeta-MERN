@@ -1,0 +1,315 @@
+// Variables
+$primary-color: #c0392b;
+$primary-dark: #a82313;
+$primary-light: #e74c3c;
+$secondary-color: #2c3e50;
+$text-dark: #2c3e50;
+$text-light: #7f8c8d;
+$text-white: #ffffff;
+$border-color: #e0e0e0;
+$bg-light: #f9f9f9;
+$bg-white: #ffffff;
+$shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.08);
+$shadow-md: 0 4px 12px rgba(0, 0, 0, 0.12);
+$shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.15);
+$transition-base: all 0.3s ease;
+$border-radius: 12px;
+$border-radius-sm: 8px;
+$container-max-width: 1200px;
+
+.an-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #fff5f5 0%, #ffffff 100%);
+}
+
+// Hero Section
+.an-hero {
+  position: relative;
+  padding: 2rem;
+  background: linear-gradient(135deg, $primary-color 0%, $primary-dark 100%);
+  overflow: hidden;
+  text-align: center;
+
+  &-inner {
+    position: relative;
+    z-index: 2;
+    max-width: $container-max-width;
+    margin: 0 auto;
+  }
+  h1 {
+    color: $text-white;
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    letter-spacing: -0.02em;
+
+    @media (min-width: 768px) {
+      font-size: 2.5rem;
+    }
+  }
+
+  p {
+    color: rgba(255, 255, 255, 0.95);
+    font-size: 1.125rem;
+    max-width: 600px;
+    margin: 0 auto 1.5rem;
+    line-height: 1.6;
+
+    @media (min-width: 768px) {
+      font-size: 1.25rem;
+    }
+  }
+
+  &-tax {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    padding: 0.5rem 1rem;
+    border-radius: 50px;
+    font-size: 0.875rem;
+    color: $text-white;
+    font-weight: 500;
+  }
+}
+
+// Animation
+@keyframes pulse {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.9;
+  }
+  50% {
+    transform: scale(1.05);
+    opacity: 1;
+  }
+}
+
+// Body Section
+.an-body {
+  padding: 3rem 1rem 5rem;
+  margin-top: -2rem;
+
+  @media (min-width: 768px) {
+    padding: 4rem 2rem 6rem;
+  }
+}
+
+// Info Card
+.an-info-card {
+  background: $bg-white;
+  border-radius: $border-radius;
+  padding: 1.75rem;
+  margin-bottom: 2rem;
+  box-shadow: $shadow-sm;
+  transition: $transition-base;
+
+  &:hover {
+    box-shadow: $shadow-md;
+    transform: translateY(-2px);
+  }
+
+  &__title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: $primary-color;
+    margin-bottom: 1.25rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 3px solid $primary-light;
+    display: inline-block;
+  }
+
+  p {
+    color: $text-dark;
+    line-height: 1.8;
+    font-size: 1rem;
+    margin: 0;
+    text-align: justify;
+  }
+}
+
+// Bank Card
+.an-bank-card {
+  border-radius: $border-radius;
+  padding: 1.75rem;
+  color: $text-dark;
+  box-shadow: $shadow-md;
+  transition: $transition-base;
+
+  &:hover {
+    box-shadow: $shadow-lg;
+    transform: translateY(-2px);
+  }
+
+  &__title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+    display: inline-block;
+  }
+
+  .an-bank-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.875rem 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+
+    &:first-of-type {
+      padding-top: 0;
+    }
+
+    &:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    span:first-child {
+      font-weight: 500;
+      opacity: 0.9;
+      font-size: 0.9rem;
+    }
+
+    span:last-child {
+      font-weight: 600;
+      text-align: right;
+      word-break: break-word;
+      max-width: 60%;
+    }
+  }
+}
+
+// Loading State
+.text-center.py-5 {
+  text-align: center;
+  padding: 3rem 0;
+
+  .spinner-border {
+    color: $primary-color;
+    width: 3rem;
+    height: 3rem;
+    border-width: 0.25rem;
+  }
+}
+
+// Slip Wrap
+.an-slip-wrap {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(4px);
+  z-index: 1050;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+// Responsive Design
+@media (max-width: 991px) {
+  .an-body {
+    padding: 2rem 1rem 4rem;
+  }
+
+  .an-info-card,
+  .an-bank-card {
+    margin-bottom: 1.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .an-hero {
+    padding: 2rem 1rem 3rem;
+
+    h1 {
+      font-size: 2rem;
+    }
+
+    p {
+      font-size: 1rem;
+      padding: 0 1rem;
+    }
+  }
+
+  .an-info-card__title {
+    font-size: 1.25rem;
+  }
+
+  .an-bank-card .an-bank-row {
+    flex-direction: column;
+    gap: 0.5rem;
+
+    span:last-child {
+      max-width: 100%;
+      text-align: left;
+    }
+  }
+}
+
+// Print Styles for Donation Slip
+@media print {
+  .an-slip-wrap {
+    position: static;
+    background: none;
+    backdrop-filter: none;
+    padding: 0;
+  }
+
+  .an-hero,
+  .an-body {
+    display: none;
+  }
+}
+
+// Optional: Add smooth scrolling
+html {
+  scroll-behavior: smooth;
+}
+
+// Optional: Custom scrollbar
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: gray;
+  border-radius: 5px;
+}
+
+// ── QR Image inside bank card ──
+.an-qr-image-wrap {
+  width: 100%;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+}
+
+.an-qr-image {
+  width: 350px;
+  height: 350px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto;
+  border-radius: 8px;
+}

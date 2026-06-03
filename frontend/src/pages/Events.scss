@@ -1,0 +1,772 @@
+// ── Tokens ────────────────────────────────────────────────────
+$gold: #ffbf00;
+$orange: #ff7900;
+$orange-dk: #cc6000;
+$cream: #fffbf0;
+$cream-dk: #fff3cc;
+$text: #1a1200;
+$white: #ffffff;
+
+// ── Page Hero ─────────────────────────────────────────────────
+.page-hero {
+  background: linear-gradient(135deg, $orange-dk 0%, $orange 50%, $gold 100%);
+  padding: 36px 0 32px;
+  text-align: center;
+  color: #fff;
+
+  &__title {
+    font-size: clamp(1.5rem, 3vw, 2.2rem);
+    font-weight: 800;
+    margin-bottom: 8px;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.15);
+  }
+
+  &__subtitle {
+    font-size: 1rem;
+    opacity: 0.85;
+    margin: 0;
+  }
+}
+
+.events-section {
+  padding: 50px 0;
+  background: $cream;
+  min-height: 60vh;
+}
+
+.event-image-placeholder {
+  width: 100%;
+  height: 100%;
+  min-height: 110px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  color: rgba($orange, 0.5);
+  background: $cream-dk;
+}
+
+// Filters
+.events-filters {
+  background: white;
+  border-radius: 10px;
+  padding: 18px 22px;
+  margin-bottom: 28px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.07);
+
+  .form-control,
+  .form-select {
+    border: 1.5px solid #ddd;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    transition: border-color 0.2s;
+
+    &:focus {
+      border-color: #ff7900;
+      box-shadow: 0 0 0 3px rgba(0, 125, 111, 0.1);
+    }
+  }
+}
+
+.search-box {
+  position: relative;
+
+  .search-icon {
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #aaa;
+    z-index: 2;
+    font-size: 0.85rem;
+  }
+
+  .form-control {
+    padding-left: 34px;
+  }
+}
+
+.result-count {
+  font-size: 0.82rem;
+  color: #888;
+  white-space: nowrap;
+}
+
+// Event List
+.event-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+// Event Card
+.event-card {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.07);
+  display: flex;
+  align-items: stretch;
+  overflow: hidden;
+  transition:
+    box-shadow 0.25s,
+    transform 0.25s;
+  border: 1px solid #eee;
+
+  &:hover {
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+    transform: translateY(-2px);
+  }
+}
+
+// Image
+.event-image-wrap {
+  position: relative;
+  width: 160px;
+  min-width: 160px;
+  height: 160px;
+  cursor: pointer;
+  overflow: hidden;
+  flex-shrink: 0;
+  align-self: stretch;
+
+  &:hover .event-image {
+    transform: scale(1.05);
+  }
+
+  &:hover .image-overlay {
+    opacity: 1;
+  }
+}
+
+.event-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s;
+}
+
+.image-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.25s;
+
+  span {
+    color: white;
+    font-weight: 700;
+    font-size: 1rem;
+    border: 2px solid white;
+    padding: 6px 18px;
+    border-radius: 20px;
+  }
+}
+
+// Details
+.event-details {
+  flex: 1;
+  padding: 18px 22px;
+  border-right: 1px solid #f0f0f0;
+}
+
+.event-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 8px;
+}
+
+.title-icon {
+  color: #ff7900;
+  margin-right: 4px;
+}
+
+.event-meta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+}
+
+.event-location {
+  font-size: 0.88rem;
+  color: #555;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+
+  svg {
+    color: #ff7900;
+  }
+}
+
+// Level badges
+.level-badge {
+  font-size: 0.75rem;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-weight: 600;
+}
+
+.level-national {
+  background: #e74c3c !important;
+}
+
+.level-state-level {
+  background: #ff7900 !important;
+}
+
+.level-district {
+  background: #27ae60 !important;
+}
+
+.event-desc {
+  font-size: 0.9rem;
+  color: #444;
+  margin-bottom: 12px;
+  line-height: 1.6;
+}
+
+.event-link-row {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.join-label {
+  font-size: 0.85rem;
+  color: #555;
+}
+
+.event-link {
+  font-size: 0.88rem;
+  color: #1a73e8;
+  text-decoration: underline;
+  word-break: break-all;
+
+  &:hover {
+    color: #ff7900;
+  }
+}
+
+.event-link-placeholder {
+  font-size: 0.88rem;
+  color: #999;
+  font-style: italic;
+}
+
+// Date Box
+.event-date-box {
+  width: 150px;
+  min-width: 150px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px 15px;
+  text-align: center;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.date-number {
+  font-size: 3.5rem;
+  font-weight: 900;
+  color: #ff7900;
+  line-height: 1;
+}
+
+.date-month {
+  font-size: 0.82rem;
+  color: #555;
+  font-weight: 600;
+}
+
+.date-time {
+  font-size: 0.78rem;
+  color: #777;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 4px;
+  text-align: center;
+}
+
+// No events
+.no-events {
+  text-align: center;
+  padding: 60px 20px;
+  color: #888;
+  font-size: 1rem;
+  background: white;
+  border-radius: 10px;
+}
+
+// Pagination
+.events-pagination-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 24px;
+  flex-wrap: wrap;
+  gap: 12px;
+
+  .pagination {
+    .page-link {
+      color: #ff7900;
+      border-color: #ddd;
+      font-size: 0.88rem;
+    }
+
+    .page-item.active .page-link {
+      background: #ff7900;
+      border-color: #ff7900;
+      color: white;
+    }
+
+    .page-link:hover {
+      background: #fde8c0;
+      color: #ff7900;
+    }
+  }
+}
+
+.page-info {
+  font-size: 0.88rem;
+  color: #666;
+}
+
+// Preview Modal
+.preview-modal {
+  .modal-content {
+    border-radius: 14px;
+    overflow: hidden;
+    border: none;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
+  }
+
+  .modal-body {
+    padding: 0 !important;
+  }
+}
+
+.preview-close-btn {
+  position: absolute;
+  top: 12px;
+  right: 14px;
+  z-index: 10;
+  background: rgba(0, 0, 0, 0.55);
+  border: none;
+  color: white;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: background 0.2s;
+
+  &:hover {
+    background: rgba(0, 0, 0, 0.8);
+  }
+}
+
+.preview-layout {
+  display: flex;
+  min-height: 420px;
+}
+
+.preview-img-panel {
+  width: 42%;
+  min-width: 42%;
+  flex-shrink: 0;
+  overflow: hidden;
+  min-height: 280px;
+  background: #1a0a2e;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.preview-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  min-height: 280px;
+}
+
+.preview-info {
+  flex: 1;
+  padding: 28px 26px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.preview-title {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 18px;
+  line-height: 1.4;
+}
+
+.preview-meta-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 18px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.preview-meta-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.meta-label {
+  font-size: 0.8rem;
+  color: #888;
+  font-weight: 600;
+  min-width: 90px;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  padding-top: 1px;
+}
+
+.meta-value {
+  font-size: 0.92rem;
+  color: #222;
+  font-weight: 500;
+}
+
+.preview-desc {
+  font-size: 0.92rem;
+  color: #555;
+  line-height: 1.75;
+  margin: 0 0 20px 0;
+  flex: 1;
+}
+
+.preview-link {
+  display: inline-block;
+  background: #ff7900;
+  color: white;
+  padding: 10px 22px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.88rem;
+  transition: background 0.2s;
+  align-self: flex-start;
+
+  &:hover {
+    background: #cc6000;
+    color: white;
+  }
+}
+
+.preview-link-text {
+  font-size: 0.88rem;
+  color: #999;
+  font-style: italic;
+}
+
+@media (max-width: 600px) {
+  .preview-layout {
+    flex-direction: column;
+    min-height: unset;
+  }
+
+  .preview-img-panel {
+    width: 100%;
+    min-width: unset;
+    height: 220px;
+  }
+
+  .preview-info {
+    padding: 20px 18px;
+  }
+}
+
+@media (max-width: 768px) {
+  .event-card {
+    flex-direction: column;
+  }
+
+  .event-image-wrap {
+    width: 100%;
+    min-width: unset;
+    height: 200px;
+  }
+
+  .event-date-box {
+    width: 100%;
+    flex-direction: row;
+    justify-content: center;
+    gap: 16px;
+    padding: 14px;
+    border-top: 1px solid #f0f0f0;
+  }
+
+  .date-number {
+    font-size: 2.5rem;
+  }
+
+  .event-details {
+    border-right: none;
+  }
+}
+
+// ── Akhil Bharatiya Geeta Mahotsav ──
+.agm-section {
+  background: #fff8f0;
+  padding: 64px 0;
+  border-top: 1px solid #f0e8d8;
+  border-bottom: 1px solid #f0e8d8;
+  position: relative;
+  overflow: hidden;
+}
+
+.agm-badge {
+  display: inline-block;
+  background: #fff3e0;
+  border: 1px solid #ffcc80;
+  color: #e65100;
+  border-radius: 20px;
+  padding: 5px 18px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  margin-bottom: 16px;
+}
+
+.agm-title {
+  font-size: 2.6rem;
+  font-weight: 900;
+  color: #1a3c2e;
+  line-height: 1.2;
+  margin-bottom: 16px;
+}
+
+.agm-desc {
+  color: #555;
+  font-size: 1rem;
+  line-height: 1.8;
+  margin-bottom: 24px;
+}
+
+.agm-highlights {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.agm-highlight-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #444;
+  font-size: 0.92rem;
+  font-weight: 500;
+}
+
+.agm-highlight-icon {
+  font-size: 1.1rem;
+  width: 32px;
+  height: 32px;
+  background: #fff3e0;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: #e65100;
+}
+
+.agm-card {
+  background: #fff;
+  border: 1px solid #e8ddd0;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+}
+
+.agm-card-header {
+  background: #1a3c2e;
+  color: #ffd700;
+  font-weight: 700;
+  font-size: 0.88rem;
+  letter-spacing: 0.5px;
+  padding: 14px 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  text-transform: uppercase;
+}
+
+.agm-activities {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 20px;
+}
+
+.agm-activity-chip {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  color: #fff;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  transition: all 0.2s;
+  cursor: default;
+
+  &:hover {
+    background: rgba(255, 255, 255, 0.22);
+    border-color: rgba(255, 255, 255, 0.4);
+    transform: translateY(-2px);
+  }
+}
+
+.agm-activity-icon {
+  font-size: 0.95rem;
+  line-height: 1;
+}
+
+@media (max-width: 768px) {
+  .agm-title {
+    font-size: 1.9rem;
+  }
+
+  .agm-section {
+    padding: 48px 0;
+  }
+}
+
+// ── Varshik Karya Yojana ──
+.vky-section {
+  background: #fffbf0;
+  padding: 64px 0;
+  border-bottom: 1px solid #ffbf00;
+}
+
+.vky-icon-wrap {
+  font-size: 3.5rem;
+  margin-bottom: 12px;
+  line-height: 1;
+}
+
+.vky-badge {
+  display: inline-block;
+  background: #ff7900;
+  color: #fff;
+  border-radius: 20px;
+  padding: 4px 16px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.vky-title {
+  font-size: 2.2rem;
+  font-weight: 900;
+  color: #1a0a00;
+  margin-bottom: 16px;
+  line-height: 1.25;
+}
+
+.vky-desc {
+  color: #555;
+  font-size: 0.97rem;
+  line-height: 1.85;
+  margin: 0;
+}
+
+.vky-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 24px 20px;
+  height: 100%;
+  border: 1px solid rgba(0, 125, 111, 0.12);
+  box-shadow: 0 4px 16px rgba(0, 125, 111, 0.07);
+  transition:
+    transform 0.25s,
+    box-shadow 0.25s;
+
+  &:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 28px rgba(0, 125, 111, 0.15);
+    border-color: rgba(0, 125, 111, 0.3);
+  }
+}
+
+.vky-card-icon {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  line-height: 1;
+}
+
+.vky-card-title {
+  font-size: 1rem;
+  font-weight: 800;
+  color: #ff7900;
+  margin-bottom: 8px;
+}
+
+.vky-card-desc {
+  font-size: 0.85rem;
+  color: #666;
+  line-height: 1.65;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .vky-title {
+    font-size: 1.7rem;
+  }
+
+  .vky-section {
+    padding: 48px 0;
+  }
+}
+
+// ── Mahotsav Programmes List ──────────────────────────────────
+.agm-programmes-list {
+  margin: 0;
+  padding: 20px 20px 20px 36px;
+  columns: 2;
+  column-gap: 24px;
+
+  li {
+    font-size: 0.9rem;
+    color: #333;
+    line-height: 1.6;
+    margin-bottom: 10px;
+    padding-left: 4px;
+    break-inside: avoid;
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+
+  @media (max-width: 576px) {
+    columns: 1;
+  }
+}

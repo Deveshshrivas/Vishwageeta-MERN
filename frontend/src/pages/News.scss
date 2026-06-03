@@ -1,0 +1,233 @@
+// ── Tokens ────────────────────────────────────────────────────
+$gold: #ffbf00;
+$orange: #ff7900;
+$orange-dk: #cc6000;
+$cream: #fffbf0;
+$cream-dk: #fff3cc;
+$text: #1a1200;
+$white: #ffffff;
+
+// ── Page Hero ─────────────────────────────────────────────────
+.page-hero {
+  background: linear-gradient(135deg, $orange-dk 0%, $orange 50%, $gold 100%);
+  padding: 36px 0 32px;
+  text-align: center;
+  color: #fff;
+
+  &__title {
+    font-size: clamp(1.5rem, 3vw, 2.2rem);
+    font-weight: 800;
+    margin-bottom: 8px;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.15);
+  }
+
+  &__subtitle {
+    font-size: 1rem;
+    opacity: 0.85;
+    margin: 0;
+  }
+}
+
+// ── Section ───────────────────────────────────────────────────
+.news-section {
+  padding: 52px 0 72px;
+  background: $cream;
+  min-height: 60vh;
+}
+
+.news-count {
+  font-size: 0.9rem;
+  color: #888;
+}
+
+// ── Search ────────────────────────────────────────────────────
+.news-search-group {
+  .input-group-text {
+    background: #fff;
+    border-right: none;
+    color: #888;
+  }
+
+  .form-control {
+    border-left: none;
+    box-shadow: none;
+
+    &:focus {
+      box-shadow: 0 0 0 3px rgba($orange, 0.12);
+      border-color: $orange;
+    }
+  }
+}
+
+.news-select:focus {
+  box-shadow: 0 0 0 3px rgba($orange, 0.12);
+  border-color: $orange;
+}
+
+// ── Card ──────────────────────────────────────────────────────
+.news-card-link {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+  height: 100%;
+}
+
+.news-card {
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.07);
+  transition:
+    transform 0.25s,
+    box-shadow 0.25s;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+
+  &:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 32px rgba($orange, 0.13);
+  }
+
+  &:hover .news-img {
+    transform: scale(1.04);
+  }
+}
+
+.news-img-wrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16/9;
+  overflow: hidden;
+  background: $cream-dk;
+}
+
+.news-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s;
+}
+
+.news-img-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3rem;
+  color: rgba($orange, 0.4);
+}
+
+.news-cat-badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: rgba($orange, 0.88);
+  color: #fff;
+  font-size: 0.7rem;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 20px;
+  backdrop-filter: blur(4px);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.news-body {
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.news-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: $text;
+  margin: 0 0 8px;
+  line-height: 1.4;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.news-excerpt {
+  font-size: 0.85rem;
+  color: #555;
+  line-height: 1.6;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  margin: 0 0 12px;
+  flex: 1;
+}
+
+.news-meta {
+  display: flex;
+  gap: 14px;
+  font-size: 0.75rem;
+  color: #888;
+  margin-bottom: 8px;
+  flex-wrap: wrap;
+}
+
+.news-tags {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  flex-wrap: wrap;
+  color: #aaa;
+  font-size: 0.75rem;
+}
+
+.news-tag {
+  font-size: 0.7rem !important;
+  border: 1px solid #e5e7eb !important;
+  background: #f8faf9 !important;
+  color: #555 !important;
+}
+
+// ── Pagination ────────────────────────────────────────────────
+.news-pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  margin-top: 48px;
+  flex-wrap: wrap;
+}
+
+.news-page-btn {
+  min-width: 38px;
+  height: 38px;
+  padding: 0 10px;
+  border: 2px solid $cream-dk;
+  background: #fff;
+  color: $orange;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+
+  &:hover:not(:disabled) {
+    background: $cream-dk;
+    border-color: $orange;
+  }
+
+  &.active {
+    background: linear-gradient(135deg, $gold, $orange);
+    color: $text;
+    border-color: transparent;
+    font-weight: 800;
+    box-shadow: 0 4px 12px rgba($orange, 0.3);
+  }
+
+  &:disabled {
+    opacity: 0.35;
+    cursor: not-allowed;
+  }
+}

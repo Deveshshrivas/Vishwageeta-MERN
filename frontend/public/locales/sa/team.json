@@ -1,0 +1,28 @@
+{
+  "heroTitle": "अस्माकं दलम्",
+  "heroSubtitle": "भगवद्गीतायाः ज्ञानं प्रसारयन्तः राज्यवारसमन्वयकाः",
+  "filters": {
+    "searchLabel": "अन्वेषयतु",
+    "searchPlaceholder": "नाम्ना, केन्द्रेण, राज्येन, मोबाइलेन वा अन्वेषयतु...",
+    "allRegions": "— प्रदेशं चिनोतु —",
+    "stateLabel": "राज्येन फ़िल्टर करोतु",
+    "allStates": "— राज्यं चिनोतु —",
+    "designationLabel": "पदनाम्ना फ़िल्टर करोतु",
+    "allDesignations": "सर्वाणि पदनामानि",
+    "found": "{{count}} प्राप्ताः"
+  },
+  "table": {
+    "sl": "क्र.",
+    "state": "राज्यम्",
+    "centre": "केन्द्रम्",
+    "contactPerson": "सम्पर्कव्यक्तिः",
+    "designation": "पदनाम",
+    "mobile": "मोबाइलः",
+    "address": "पता",
+    "loading": "लोड्यते…",
+    "noRecords": "कोऽपि अभिलेखः न प्राप्तः।"
+  },
+  "pagination": {
+    "showing": "{{from}}–{{to}} दर्श्यन्ते, कुलम् {{total}} अभिलेखाः"
+  }
+}

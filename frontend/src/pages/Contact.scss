@@ -1,0 +1,135 @@
+$primary: #007d6f;
+$primary-dark: #005a50;
+
+// ── Hero ──────────────────────────────────────────────────────
+.ct-hero {
+  background: linear-gradient(135deg, #cc6000 0%, #ff7900 50%, #ffbf00 100%);
+  padding: 48px 0 40px;
+  text-align: center;
+  color: #fff;
+
+  &__title {
+    font-size: clamp(1.6rem, 3vw, 2.4rem);
+    font-weight: 800;
+    margin-bottom: 8px;
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.15);
+  }
+
+  &__sub {
+    font-size: 1rem;
+    opacity: 0.88;
+    margin: 0;
+  }
+}
+
+// ── Body ──────────────────────────────────────────────────────
+.ct-body {
+  background: #f8f9fc;
+  padding: 60px 0 72px;
+}
+
+// ── Details panel ─────────────────────────────────────────────
+.ct-details {
+  background: #fff;
+  border-radius: 16px;
+  padding: 36px 32px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.07);
+  height: 100%;
+}
+
+.ct-section-label {
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #94a3b8;
+  margin: 0 0 8px;
+
+  &:not(:first-child) {
+    margin-top: 28px;
+  }
+}
+
+.ct-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 0.95rem;
+  color: #334155;
+  line-height: 1.7;
+
+  a {
+    color: #334155;
+    text-decoration: none;
+
+    &:hover {
+      color: $primary;
+    }
+  }
+}
+
+.ct-icon {
+  flex-shrink: 0;
+  margin-top: 2px;
+
+  &--address {
+    color: #e85d04;
+  }
+  &--phone {
+    color: #2563eb;
+  }
+  &--email {
+    color: #7c3aed;
+  }
+  &--hours {
+    color: $primary;
+  }
+}
+
+// ── Social ────────────────────────────────────────────────────
+.ct-social {
+  margin-top: 28px;
+}
+
+.ct-social-icons {
+  display: flex;
+  gap: 14px;
+
+  a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: #f1f5f9;
+    color: #475569;
+    transition:
+      background 0.2s,
+      color 0.2s;
+
+    &:hover {
+      background: $primary;
+      color: #fff;
+    }
+  }
+}
+
+// ── Map ───────────────────────────────────────────────────────
+.ct-map {
+  border-radius: 16px;
+  overflow: hidden;
+  height: 480px;
+  box-shadow: 0 4px 28px rgba(0, 0, 0, 0.12);
+
+  iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+  }
+
+  @media (max-width: 991px) {
+    height: 320px;
+  }
+}

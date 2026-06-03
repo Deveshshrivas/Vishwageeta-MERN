@@ -1,0 +1,82 @@
+{
+  "heroTitle": "Events",
+  "heroSubtitle": "Upcoming and past events across India",
+  "filters": {
+    "searchPlaceholder": "Search by title, location…",
+    "allRegions": "— Select Region —",
+    "allStates": "— Select State —",
+    "found": "{{count}} found"
+  },
+  "list": {
+    "loading": "Loading events…",
+    "noEvents": "No events found. Try adjusting your filters.",
+    "preview": "Preview",
+    "joinInfo": "Join / More info:",
+    "joinInfoArrow": "Join / More Info →"
+  },
+  "pagination": {
+    "showing": "Showing {{from}}–{{to}} of {{total}}"
+  },
+  "modal": {
+    "date": "Date",
+    "time": "Time",
+    "location": "Location",
+    "region": "Region",
+    "state": "State"
+  },
+  "mahotsav": {
+    "badge": "Annual Spiritual Ceremony",
+    "title": "Akhil Bharatiya Geeta Mahotsav",
+    "desc": "This is an annual, spiritual and cultural literary ceremony celebrated every year in various provinces of the country.",
+    "highlights": {
+      "provinces": "Organised in various provinces of the country",
+      "annual": "Annual festival held every year",
+      "spiritual": "Spiritual and cultural programmes",
+      "workPlan": "Organisational work plan and deliberation"
+    },
+    "programmesTitle": "Programmes Under the Festival",
+    "programmes": [
+      "Gita Public Awareness March",
+      "Gita Exhibition",
+      "Gita Manas Conference",
+      "Sanskrit Conference",
+      "Yoga Science Conference",
+      "Astrology Science Conference",
+      "Health Conference",
+      "Environment Conference",
+      "Cow Protection & Conservation Conference",
+      "Gita Self-Study Conference",
+      "Gita Research Seminar",
+      "Gita Knowledge-Science Competition",
+      "Cultural Evening",
+      "Gita Drama",
+      "Gita Training",
+      "Uninterrupted Gita Recitation & Yajna",
+      "Gita Discourse",
+      "Deliberation on Organisational Work Plan"
+    ]
+  },
+  "workPlan": {
+    "badge": "Vishwa Geeta Pratishthanam",
+    "title": "Annual Work Plan",
+    "desc": "The executive committees of the district, province and centre of Vishwa Geeta Pratishthanam together prepare the annual work plan, on the basis of which the centre prepares its detailed work plan. It contains a description of the main programmes to be carried out throughout the year.",
+    "levels": {
+      "district": {
+        "title": "District Level",
+        "desc": "Preparation of local work plan by the district executive committee"
+      },
+      "province": {
+        "title": "Province Level",
+        "desc": "Outline of regional programmes by the provincial executive committee"
+      },
+      "central": {
+        "title": "Central Level",
+        "desc": "Determination of detailed national work plan by the centre"
+      },
+      "annual": {
+        "title": "Annual Review",
+        "desc": "Description and evaluation of main programmes throughout the year"
+      }
+    }
+  }
+}

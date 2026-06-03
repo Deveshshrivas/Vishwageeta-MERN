@@ -1,0 +1,45 @@
+{
+  "heroTitle": "Contact Us",
+  "heroSubtitle": "We'd love to hear from you",
+  "infoCards": {
+    "address": "Our Address",
+    "phone": "Phone",
+    "email": "Email"
+  },
+  "form": {
+    "title": "Send Us a Message",
+    "subtitle": "Fill in the form and our team will get back to you within 24 hours.",
+    "fullName": "Full Name *",
+    "fullNamePlaceholder": "Your full name",
+    "emailAddress": "Email Address *",
+    "emailPlaceholder": "your@email.com",
+    "phoneNumber": "Phone Number",
+    "phonePlaceholder": "+91 XXXXX XXXXX",
+    "subject": "Subject *",
+    "subjectPlaceholder": "Select a subject",
+    "subjects": {
+      "generalInquiry": "General Inquiry",
+      "membership": "Membership",
+      "donation": "Donation",
+      "geetaExam": "Geeta Exam",
+      "technicalSupport": "Technical Support",
+      "refundRequest": "Refund Request",
+      "other": "Other"
+    },
+    "message": "Message *",
+    "messagePlaceholder": "Write your message here...",
+    "sendBtn": "Send Message"
+  },
+  "success": {
+    "emoji": "🙏",
+    "title": "Thank you for reaching out!",
+    "text": "We have received your message and will respond shortly.",
+    "sendAnother": "Send Another Message"
+  },
+  "sidebar": {
+    "followUs": "Follow Us",
+    "quickLinks": "Quick Links",
+    "privacyPolicy": "Privacy Policy",
+    "termsConditions": "Terms & Conditions"
+  }
+}

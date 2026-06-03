@@ -1,0 +1,7 @@
+{
+  "heroTitle": "Videos",
+  "heroSubtitle": "Watch our spiritual events and discourses",
+  "loading": "Loading videos…",
+  "noVideos": "No videos yet. Check back soon.",
+  "showing": "Showing {{from}}–{{to}} of {{total}}"
+}

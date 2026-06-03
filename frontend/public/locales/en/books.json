@@ -1,0 +1,11 @@
+{
+  "heroTitle": "Books & Publications",
+  "heroSubtitle": "Explore our spiritual library of sacred texts & wisdom",
+  "filters": {
+    "searchPlaceholder": "Search by title, author or category...",
+    "allCategories": "All Categories"
+  },
+  "loading": "Loading…",
+  "noBooks": "No books found.",
+  "loginToAccess": "Login as member to access"
+}

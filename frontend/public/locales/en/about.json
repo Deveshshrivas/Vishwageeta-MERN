@@ -1,0 +1,78 @@
+{
+  "heroTitle": "Introduction to Vishwa Geeta Pratishthanam",
+  "heroSubtitle": "An organisation dedicated to the propagation of Gita and Sanskrit",
+  "intro": {
+    "label": "The World's Universally Accepted Scripture",
+    "title": "Shrimad Bhagavad Gita",
+    "para1": "The name that embodies the supreme message of life-philosophy and spirituality — full of dharma, wealth, fame and unbroken divine glory — is Shrimad Bhagavad Gita. The Gita is the essence of the Vedas, Upanishads and Sanatan culture.",
+    "para2": "Shrimad Bhagavad Gita, which teaches the entire world the lesson of \"Karmanyevadhikaraste Ma Phaleshu Kadachana\", still holds the most important place in world literature. The Gita is the constitution of humanity and an immortal treasury of universal consciousness and knowledge-science, along with the divine message of universal brotherhood."
+  },
+  "founding": {
+    "label": "Establishment",
+    "title": "Vishwa Geeta Pratishthanam",
+    "para1": "Dedicated and austere scholar \"Acharya Ramesh Kumar Pandey Ji\", devoted to the propagation of Gita and Sanskrit, originally conceived the idea and ideology of Vishwa Geeta Pratishthanam to establish the welfare message of Sanatan culture, the divine language Sanskrit and Shrimad Bhagavad Gita among the people — at the city of the world-renowned knowledge-science guru Acharya Sandipani, the learning place of Gita-singer Jagadguru Yogeshwar Lord Shri Krishna, the foundational land of Gita knowledge — Sandipani Ashram, Ujjain — on the day of Shri Krishna Janmashtami in Vikram Samvat 2054, 1996 CE.",
+    "highlight": "Vikram Samvat 2054 (1996 CE) on the auspicious day of Shri Krishna Janmashtami, at Sandipani Ashram, Ujjain — Vishwa Geeta Pratishthanam was established.",
+    "para2": "In this sacred and important work of formal registered establishment, Avantika Pithadhishwar, Vyakaran-Vedantacharya Swami Shri Ranganathacharya Ji Maharaj and other Gita devotees made an important contribution as patrons."
+  },
+  "organisation": {
+    "label": "Organisation",
+    "title": "Organisational Structure",
+    "para1": "Vishwa Geeta Pratishthanam is continuously engaged in the work of propagation and self-study of Gita in many countries of the world including India. Full-time and part-time workers who have dedicated their lives to this sacred work — educated and uneducated, business and non-business, householders and students from all sections of society — are constantly engaged in the service of Gita.",
+    "para2": "At the central, provincial, district, tehsil, town and village level, the Gita Self-Study Circle functions as the basic unit.",
+    "levels": {
+      "central": "Central",
+      "province": "Province",
+      "district": "District",
+      "tehsil": "Tehsil",
+      "town": "Town",
+      "village": "Village"
+    }
+  },
+  "objectives": {
+    "label": "Objectives",
+    "title": "Goals & Objectives",
+    "items": [
+      "To establish Shrimad Bhagavad Gita as both the national and world scripture, Sanskrit as the national language, Cow as the national Kamdhenu, and to replace the modern education system with the ancient Gurukul education system.",
+      "To regularly broadcast the Gita melodiously through Akashvani, Doordarshan and media channels, spreading the welfare message and spirituality of Shrimad Bhagavad Gita to every person, teaching the lesson of universal brotherhood and fraternity to the entire world, and connecting the scientific language Sanskrit and its literature with the common people.",
+      "To conduct research to reveal the scientific aspects of Vedas, Upanishads, philosophy, astrology, Ayurveda, music and self-study.",
+      "To connect the scientific language Sanskrit — the mother of all languages and national unity — and its literature with the common people.",
+      "To include useful and instructive portions of Shrimad Bhagavad Gita in the curriculum of all classes in schools, colleges and universities, and to establish Gita self-study centres there.",
+      "To inscribe Gita maxims in all institutions, offices and courts in accordance with the glory of Shrimad Bhagavad Gita, and to present the Gita with commentary in national and state honours.",
+      "To organise Gita Week with the cooperation of local administration wherever possible and to award the Vyas Puraskar.",
+      "To revive the ancient tradition of scriptural self-study that is being lost, and to bring concentration, happiness, peace, harmony and family prosperity back into life.",
+      "To bring Gita Manas Prachar Samitis and religious, cultural, educational and spiritual institutions operating in India and abroad onto a single platform.",
+      "To establish Gita Sanskrit self-study circles at home, family, village, town, tehsil, district, division, state and country level across the entire world.",
+      "To establish Gita Gurukul, Gita College and Gita University for education in Sanskrit, Yoga, Ayurveda, Astrology and Music, and to organise residential and non-residential training classes for propagation of Gita knowledge.",
+      "To conduct Gita-Sanskrit examinations at all levels for all citizens to promote Gita knowledge, science and self-study.",
+      "To run service projects through Gita self-study circles to promote public welfare service.",
+      "To publish Gita-related research articles and books, and to provide guidance in the fields of science, management and health.",
+      "To run training and service activities in contemporary fields such as health, yoga, Ayurveda, astrology, cow protection and conservation, and environmental protection.",
+      "To free human society from the distinctions of high-low, untouchability and inequality, and to teach the lesson of \"universal brotherhood\" according to the path of equality, restraint, dedication and duty."
+    ]
+  },
+  "workPlan": {
+    "label": "Annual Work Plan",
+    "title": "Annual Work Plan",
+    "description": "The executive committees of the districts, provinces and centre of Vishwa Geeta Pratishthanam together prepare the annual work plan each year, on the basis of which the centre prepares its detailed work plan. It contains a description of the main programmes to be carried out throughout the year.",
+    "viewAll": "View All",
+    "noPlans": "No work plans available."
+  },
+  "training": {
+    "label": "Training",
+    "title": "Training Courses Offered",
+    "courses": {
+      "selfImprovement": "Self-Study Education Class",
+      "gita": "Gita Education Class",
+      "sanskrit": "Sanskrit Education Class",
+      "astrology": "Astrology Education Class",
+      "health": "Health Education Class",
+      "yoga": "Yoga Science Education Class",
+      "grammar": "Grammar Education Class",
+      "music": "Music Education Class",
+      "sacrament": "Sacrament Education Class",
+      "songMusic": "Song & Music Education Class",
+      "hymn": "Hymn Singing Education Class",
+      "management": "Management Education Class"
+    }
+  }
+}

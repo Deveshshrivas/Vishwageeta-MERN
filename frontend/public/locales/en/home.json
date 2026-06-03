@@ -1,0 +1,208 @@
+{
+  "stats": [
+    { "number": "10 million", "label": "People trained to speak Samskrit" },
+    { "number": "100,000", "label": "Samskrit teachers trained to teach" },
+    { "number": "6000", "label": "Samskrit-Homes given shape" },
+    { "number": "4500", "label": "Centers across 26 countries world-wide" }
+  ],
+  "fallbackTitle": "Vishwa Geeta Pratishthan",
+  "fallbackSubtitle": "Spreading the Divine Wisdom of Bhagavad Gita",
+  "about": {
+    "eyebrow": "Who We Are",
+    "readMore": "Read More",
+    "estBadge": "Est. 1998",
+    "sectionTitle": "About Us",
+    "para1": "Encapsulating the ultimate message of philosophy of life and spirituality – full of religion, wealth, fame and eternal glory – that name is Srimad Bhagavad Gita. Geeta is the essence of Vedas, Upanishads and Sanatan culture.",
+    "para2": "Srimad Bhagavad Gita, which teaches the lesson of 'Karmanyevadhikaraste Ma Faleshu Kadachan' to the entire world, still holds the highest place in world literature. Geeta is the constitution of humanity and an immortal encyclopedia of universal consciousness and knowledge."
+  },
+  "events": {
+    "eyebrow": "What's Happening",
+    "title": "Upcoming Events",
+    "viewAll": "View All",
+    "details": "Details"
+  },
+  "community": {
+    "joinTitle": "Join Our Community",
+    "joinText": "Become a member and get access to exclusive events, resources, and spiritual guidance.",
+    "joinBtn": "Join Membership",
+    "supportTitle": "Support Our Mission",
+    "supportText": "Your donation helps spread the divine wisdom of Bhagavad Gita to every home across the world.",
+    "donateBtn": "Donate Now"
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "subtitle": "Find answers to common questions about our programs and activities.",
+    "empty": "No FAQs added yet. Check back soon!"
+  },
+  "gita": {
+    "title": "Gita Swadhyay",
+    "subtitle": "Gita Self-Study, propagation and service activities of Shrimad Bhagavad Gita",
+    "readMore": "Read More"
+  },
+  "services": {
+    "title": "Our Services",
+    "subtitle": "Everything we offer to our spiritual community",
+    "explore": "Explore",
+    "cards": {
+      "books": {
+        "title": "Books & Publications",
+        "desc": "Explore our spiritual library of sacred Gita texts, free and members-only books."
+      },
+      "classes": {
+        "title": "Gita Classes & Exam",
+        "desc": "Join regular Bhagavad Gita classes and appear in the Geeta Pariksha examination."
+      },
+      "membership": {
+        "title": "Community Membership",
+        "desc": "Become a member and get exclusive access to resources, events and spiritual guidance."
+      },
+      "donate": {
+        "title": "Donate & Support",
+        "desc": "Support our mission to spread the divine wisdom of Bhagavad Gita across the world."
+      }
+    }
+  },
+  "gitaSwadhyay": {
+    "items": {
+      "gita-swadhyay-mandal": {
+        "title": "Gita Swadhyay Mandal",
+        "subtitle": "Spreading Gita from home to home",
+        "shortDesc": "Gita Sanskrit Swadhyay Mandal Scheme — spreading the message of Gita to every person",
+        "content": {
+          "shloka": "May Gita be spread from home to home, may there be good conduct and good thoughts.\nMay my India be as it was before, may the Jagadguru come once again.",
+          "para1": "With the aim of spreading the welfare message of Gita and the useful literature of Sanskrit to every home and every person, Vishwa Geeta Pratishthanam has launched the Gita Sanskrit Swadhyay Mandal Scheme.",
+          "para2": "The Gita Sanskrit Swadhyay Mandal is an important grassroots unit of the organisational structure of Vishwa Geeta Pratishthanam, contributing to fulfilling the work expansion and objectives of the institution.",
+          "para3": "According to local convenience, daily, weekly, fortnightly or monthly self-study circles are conducted at town, village, neighbourhood and locality level.",
+          "para4": "Based on the prescribed curriculum, Gita devotees gather for about one and a half hours and present with or without music. It includes sequential singing of at least 11 or 15 Gita verses and a brief explanation.",
+          "para5": "To ensure participation of every person, the coordinator and self-study head form their circle as per the attached form, send its information to the provincial and central Gita self-study head, and regularly conduct the Gita Sanskrit Swadhyay Mandal."
+        }
+      },
+      "swadhyay-patrak": {
+        "title": "Gita Swadhyay Patrak",
+        "subtitle": "Self-Study Circle Registration",
+        "shortDesc": "Formation and registration form for the Gita Swadhyay Mandal",
+        "content": {
+          "para1": "The Gita Swadhyay Patrak is an important document published by Vishwa Geeta Pratishthanam through which the Gita Swadhyay Mandal is formally formed and registered.",
+          "para2": "This form is filled with information about the circle coordinator, self-study head and members, and sent to the provincial and central office.",
+          "para3": "Through this form, a record is maintained of the regular activities, location, time and membership count of the self-study circle.",
+          "para4": "This form is an important means of bringing organisational strength to the propagation of Gita self-study. For more information, contact the central office."
+        }
+      },
+      "geeta-saptotsav": {
+        "title": "Gita Saptotsav",
+        "subtitle": "Seven Sacred Festivals",
+        "shortDesc": "Seven sacred festivals celebrated every year by Vishwa Geeta Pratishthanam",
+        "content": {
+          "intro": "Seven sacred festivals related to the Gita are organised every year by Vishwa Geeta Pratishthanam. These festivals are important occasions for Indian culture, spirituality and the propagation of Gita:",
+          "festivals": [
+            {
+              "label": "First Festival",
+              "title": "New Year Welcome Ceremony",
+              "date": "Varsha Pratipada (Chaitra Shukla Pratipada)",
+              "desc": "On the auspicious occasion of the Hindu New Year, the new year is welcomed and celebrated. Gita recitation, yajna and cultural programmes are organised. A pledge is taken to imbibe the message of Gita in life."
+            },
+            {
+              "label": "Second Festival",
+              "title": "Shri Hanuman Jayanti Mahotsav",
+              "date": "Chaitra Shukla Purnima",
+              "desc": "A grand festival is organised on the birthday of Shri Hanuman Ji — the symbol of devotion, strength and service. Sundarkand recitation, Hanuman Chalisa and special recitation of the Bhakti Yoga section of the Gita are held."
+            },
+            {
+              "label": "Third Festival",
+              "title": "Adi Shankaracharya Jayanti",
+              "date": "Vaishakh Shukla Panchami",
+              "desc": "On the birthday of Jagadguru Adi Shankaracharya Ji, special study of his Advaita Vedanta philosophy and Gita commentary is conducted. A scholars assembly and scripture discussion is organised."
+            },
+            {
+              "label": "Fourth Festival",
+              "title": "Guru Purnima & Vyas Jayanti",
+              "date": "Ashadhi Purnima",
+              "desc": "On the auspicious occasion of Maharshi Vedvyas Ji's birthday and Guru Purnima, the Guru-disciple tradition is honoured. Guru worship, Gita recitation and honouring of teachers is done."
+            },
+            {
+              "label": "Fifth Festival",
+              "title": "Shri Krishna Janmashtami",
+              "date": "Bhadrapad Krishna Ashtami — Foundation & Dedication Day",
+              "desc": "The Janmashtami of Lord Shri Krishna is also the Foundation and Dedication Day of Vishwa Geeta Pratishthanam. Night vigil, bhajan-kirtan, Gita recitation and special abhishek are organised."
+            },
+            {
+              "label": "Sixth Festival",
+              "title": "Gita Week & Gita Jayanti",
+              "date": "Margashirsha Shukla Ekadashi (Mokshada Ekadashi)",
+              "desc": "The most important festival. On this day at Kurukshetra, Lord Shri Krishna gave the discourse of Gita to Arjuna. Gita Week is celebrated from 3 days before to 3 days after Ekadashi, with lecture series, competitions, uninterrupted recitation and conferences."
+            },
+            {
+              "label": "Seventh Festival",
+              "title": "Swadhyay Vasantotsav & Saraswati Jayanti",
+              "date": "Magh Shukla Panchami (Vasant Panchami)",
+              "desc": "On the birthday of Goddess Saraswati — deity of knowledge, wisdom and arts — the Swadhyay Vasantotsav is celebrated. Gita distribution among students, self-study competitions and cultural programmes are organised."
+            }
+          ]
+        }
+      },
+      "geeta-jayanti": {
+        "title": "Gita Jayanti Week",
+        "subtitle": "Seven-Day Grand Festival",
+        "shortDesc": "Gita Jayanti Week celebrated every year on Margashirsha Shukla Mokshada Ekadashi",
+        "content": {
+          "intro": "Every year on Margashirsha Shukla Mokshada Ekadashi, Gita Jayanti is celebrated. With the cooperation of various educational institutions, Gita Week is celebrated from 3 days before to 3 days after:",
+          "days": [
+            {
+              "label": "Day One",
+              "title": "Gita Public Awareness March",
+              "date": "Three days before Gita Jayanti",
+              "desc": "Gita Public Awareness March and Gita Family Conference are organised. An awareness march is taken out in towns and villages to spread the message of Gita from home to home."
+            },
+            {
+              "label": "Day Two",
+              "title": "School-Level Gita Lecture Series",
+              "date": "Two days before Gita Jayanti",
+              "desc": "Gita lecture series and various competitions are organised at school level. Verse recitation, essay writing, debate and painting competitions are held among students."
+            },
+            {
+              "label": "Day Three",
+              "title": "College-Level Gita Lecture Series",
+              "date": "One day before Gita Jayanti",
+              "desc": "Gita lecture series and various competitions are organised at college and university level. Lectures and discussions on Gita philosophy, Karma Yoga and life management are held among youth."
+            },
+            {
+              "label": "Day Four",
+              "title": "Collective Uninterrupted Gita Recitation & Yajna",
+              "date": "Gita Jayanti — Mokshada Ekadashi",
+              "desc": "On the main Gita Jayanti day, a grand collective uninterrupted Gita recitation and yajna is organised. Hundreds of Gita devotees gather and recite the complete Gita."
+            },
+            {
+              "label": "Day Five",
+              "title": "Devotional Music, Poetry & Gita Singing",
+              "date": "One day after Gita Jayanti",
+              "desc": "A beautiful programme of devotional music, poetry recitation and Gita singing is organised. Gita verses are sung in various ragas. This evening is filled with spiritual joy."
+            },
+            {
+              "label": "Day Six",
+              "title": "Gita Cultural Bhajan Evening & Poets Conference",
+              "date": "Two days after Gita Jayanti",
+              "desc": "A grand Gita cultural bhajan evening and poets conference is organised. Famous bhajan singers and poets sing the glory of the Gita through cultural presentations."
+            },
+            {
+              "label": "Day Seven",
+              "title": "Gita Conference, Prize Distribution & Closing",
+              "date": "Three days after Gita Jayanti",
+              "desc": "Gita Week concludes with a grand Gita conference and prize distribution ceremony. Winners of the week-long competitions are awarded and outstanding contributors to Gita service are honoured."
+            }
+          ]
+        }
+      },
+      "membership": {
+        "title": "Membership Circle",
+        "subtitle": "Join the Gita Family",
+        "shortDesc": "Become part of the vast family of Vishwa Geeta Pratishthanam",
+        "content": {
+          "para1": "The Membership Circle of Vishwa Geeta Pratishthanam is for all Gita devotees who wish to participate in this sacred mission.",
+          "para2": "By becoming a member, you can contribute to this great yajna of Gita propagation. Members receive regular newsletters, event notifications and special spiritual material.",
+          "para3": "Annual and lifetime membership options are available. Through membership, you become part of the vast family of Vishwa Geeta Pratishthanam and get the opportunity to dedicate your life to Gita service."
+        },
+        "cta": "Become a Member →"
+      }
+    }
+  }
+}

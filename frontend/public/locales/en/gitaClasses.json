@@ -1,0 +1,26 @@
+{
+  "heroTitle": "Gita Education",
+  "heroSubtitle": "Online & offline classes in Gita, Sanskrit, Yoga, Ayurveda and more",
+  "about": {
+    "para": "The teaching department of Vishwa Geeta Pratishthanam continuously conducts offline and online classes in Shrimad Bhagavad Gita, Sanskrit, Vedic literature, Yoga, Ayurveda, and more for the general public. All classes are free of charge and accessible via Google Meet."
+  },
+  "filters": {
+    "allModes": "All Modes",
+    "online": "Online",
+    "offline": "Offline",
+    "allCategories": "All"
+  },
+  "classes": {
+    "title": "Classes & Courses",
+    "noClasses": "No classes available in this category",
+    "viewDetails": "View Details →",
+    "free": "Free",
+    "joinOnline": "Join Online Class"
+  },
+  "modal": {
+    "time": "Time",
+    "instructor": "Instructor",
+    "medium": "Medium",
+    "location": "Location"
+  }
+}

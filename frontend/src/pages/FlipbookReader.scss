@@ -1,0 +1,402 @@
+$bg:      #1a1a1a;
+$surface: #2a2a2a;
+$sidebar: #3a3a3a;
+$border:  rgba(255,255,255,0.1);
+$text:    #e0e0e0;
+$muted:   #888;
+$accent:  #4a90d9;  // Chrome-like blue highlight
+
+// ── Shell ─────────────────────────────────────────────────────────────────────
+.br-shell {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  background: $bg;
+  z-index: 100;
+  overflow: hidden;
+}
+
+// ── Topbar ────────────────────────────────────────────────────────────────────
+.br-topbar {
+  flex-shrink: 0;
+  height: 48px;
+  background: $surface;
+  border-bottom: 1px solid $border;
+  display: flex;
+  align-items: center;
+  padding: 0 10px;
+  gap: 6px;
+  z-index: 30;
+}
+
+.br-topbar-left {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.br-topbar-center {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 0;
+  padding: 0 8px;
+}
+
+.br-topbar-right {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+}
+
+.br-logo {
+  height: 26px;
+  width: auto;
+  object-fit: contain;
+  border-radius: 3px;
+  opacity: 0.85;
+}
+
+.br-icon-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 5px;
+  border: none;
+  background: transparent;
+  color: $text;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.15s;
+  flex-shrink: 0;
+  -webkit-tap-highlight-color: transparent;
+  &:hover { background: rgba(255,255,255,0.1); color: #fff; }
+  &--active { background: rgba($accent,0.2); color: $accent; }
+}
+
+.br-book-title {
+  color: #fff;
+  font-size: 0.82rem;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 180px;
+  @media (min-width: 480px) { max-width: 280px; font-size: 0.86rem; }
+  @media (min-width: 768px) { max-width: 420px; }
+}
+
+.br-book-meta {
+  color: $muted;
+  font-size: 0.7rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 180px;
+  @media (min-width: 480px) { max-width: 280px; }
+}
+
+// ── Body ──────────────────────────────────────────────────────────────────────
+.br-body {
+  flex: 1;
+  display: flex;
+  min-height: 0;
+  overflow: hidden;
+  position: relative;
+}
+
+// ── Desktop sidebar — always mounted, hidden via CSS when closed ──────────────
+.br-sidebar {
+  flex-shrink: 0;
+  width: 140px;
+  background: $sidebar;
+  border-right: 1px solid $border;
+  overflow-y: auto;
+  overflow-x: hidden;
+  transition: width 0.2s ease;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255,255,255,0.15) transparent;
+  &::-webkit-scrollbar { width: 4px; }
+  &::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.15); border-radius: 4px; }
+
+  .react-pdf__Document { display: block; }
+
+  &--hidden {
+    width: 0;
+    border-right: none;
+    overflow: hidden;
+  }
+}
+
+// ── Thumbnail — Chrome style ──────────────────────────────────────────────────
+.br-thumb {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 10px 8px 6px;
+  cursor: pointer;
+  transition: background 0.12s;
+  -webkit-tap-highlight-color: transparent;
+
+  &:hover { background: rgba(255,255,255,0.06); }
+
+  &--active {
+    background: rgba($accent, 0.15);
+    .br-thumb-page { outline: 2px solid $accent; }
+    .br-thumb-label { color: $accent; font-weight: 600; }
+  }
+}
+
+.br-thumb-page {
+  width: 96px;
+  background: #fff;           // white page background like Chrome
+  box-shadow: 0 1px 4px rgba(0,0,0,0.5);
+  border-radius: 1px;
+  overflow: hidden;
+  line-height: 0;
+
+  .react-pdf__Page { display: block; }
+  .react-pdf__Page__canvas {
+    width: 100% !important;
+    height: auto !important;
+    display: block;
+    pointer-events: none;
+    user-select: none;
+  }
+}
+
+.br-thumb-blank {
+  width: 96px;
+  height: 136px;              // ~A4 ratio
+  background: #f0f0f0;
+}
+
+.br-thumb-label {
+  margin-top: 5px;
+  font-size: 0.68rem;
+  color: $muted;
+  text-align: center;
+  line-height: 1;
+}
+
+// ── Viewer ────────────────────────────────────────────────────────────────────
+.br-viewer {
+  flex: 1;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: $bg;
+  min-height: 0;
+  min-width: 0;
+
+  &--zoomed {
+    overflow: auto;
+    align-items: flex-start;
+    justify-content: flex-start;
+  }
+}
+
+.br-page-wrap {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  padding: 0 52px;
+  box-sizing: border-box;
+
+  .br-viewer--zoomed & {
+    padding: 20px 52px;
+    width: auto;
+    min-width: 100%;
+  }
+
+  @media (max-width: 599px) {
+    padding: 0 6px;
+    .br-viewer--zoomed & { padding: 12px 6px; }
+  }
+}
+
+.react-pdf__Document { display: flex; justify-content: center; }
+.react-pdf__Page     { user-select: none; }
+
+.react-pdf__Page__canvas {
+  pointer-events: none;
+  user-select: none;
+  display: block;
+  box-shadow: 0 2px 20px rgba(0,0,0,0.6);
+}
+
+.br-doc-spinner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 200px;
+  width: 100%;
+}
+
+// ── Arrows ────────────────────────────────────────────────────────────────────
+.br-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+  background: rgba(0,0,0,0.35);
+  border: none;
+  color: rgba(255,255,255,0.7);
+  width: 36px;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background 0.15s, color 0.15s;
+  &:hover:not(:disabled) { background: rgba(0,0,0,0.6); color: #fff; }
+  &:disabled { opacity: 0.12; cursor: not-allowed; }
+  &--left  { left: 8px; }
+  &--right { right: 8px; }
+
+  .br-viewer--zoomed & { position: fixed; top: calc(48px + 50% - 28px); }
+  .br-viewer--zoomed &--left  { left: calc(140px + 8px); }
+  .br-viewer--zoomed &--right { right: 8px; }
+}
+
+// ── Mobile sidebar overlay ────────────────────────────────────────────────────
+.br-mobile-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  z-index: 40;
+  &--hidden { display: none; }
+}
+
+.br-mobile-sidebar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: 140px;
+  background: $sidebar;
+  border-right: 1px solid $border;
+  overflow-y: auto;
+  overflow-x: hidden;
+  z-index: 50;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255,255,255,0.15) transparent;
+  &::-webkit-scrollbar { width: 4px; }
+  &::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.15); border-radius: 4px; }
+  .react-pdf__Document { display: block; }
+
+  &--hidden {
+    display: none;
+  }
+}
+
+// ── Toolbar ───────────────────────────────────────────────────────────────────
+.br-toolbar {
+  flex-shrink: 0;
+  height: 48px;
+  background: $surface;
+  border-top: 1px solid $border;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  padding: 0 8px;
+  z-index: 30;
+  @media (min-width: 480px) { gap: 4px; }
+}
+
+.br-tb-btn {
+  background: transparent;
+  border: none;
+  color: $text;
+  border-radius: 5px;
+  width: 34px;
+  height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background 0.12s, color 0.12s;
+  -webkit-tap-highlight-color: transparent;
+  &:hover:not(:disabled) { background: rgba(255,255,255,0.1); color: #fff; }
+  &:active:not(:disabled) { background: rgba(255,255,255,0.15); }
+  &:disabled { opacity: 0.25; cursor: not-allowed; }
+}
+
+.br-page-form {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin: 0 2px;
+}
+
+.br-page-input {
+  width: 40px;
+  height: 28px;
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.18);
+  border-radius: 4px;
+  color: #fff;
+  font-size: 0.8rem;
+  text-align: center;
+  padding: 0;
+  appearance: textfield;
+  -moz-appearance: textfield;
+  &::-webkit-outer-spin-button,
+  &::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+  &:focus { outline: none; border-color: $accent; }
+  @media (min-width: 480px) { width: 46px; }
+}
+
+.br-page-sep {
+  color: $muted;
+  font-size: 0.76rem;
+  white-space: nowrap;
+}
+
+.br-tb-zoom-label {
+  background: none;
+  border: none;
+  color: $muted;
+  font-size: 0.72rem;
+  min-width: 36px;
+  text-align: center;
+  cursor: pointer;
+  padding: 0 2px;
+  display: none;
+  @media (min-width: 360px) { display: block; }
+  &:hover { color: #fff; }
+}
+
+.br-tb-divider {
+  width: 1px;
+  height: 18px;
+  background: rgba(255,255,255,0.12);
+  margin: 0 3px;
+  flex-shrink: 0;
+  display: none;
+  @media (min-width: 360px) { display: block; }
+}
+
+// ── Loading ───────────────────────────────────────────────────────────────────
+.br-loading {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: $bg;
+  color: #fff;
+  z-index: 100;
+}
