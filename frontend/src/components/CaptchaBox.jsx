@@ -6,6 +6,7 @@ import './CaptchaBox.scss';
 export default function CaptchaBox({ onChange, resetKey }) {
     const [svg, setSvg] = useState(null);
     const [answer, setAnswer] = useState('');
+    const [token, setToken] = useState('');
     const [loading, setLoading] = useState(false);
     const [error, setError] = useState('');
 
@@ -17,8 +18,9 @@ export default function CaptchaBox({ onChange, resetKey }) {
         setLoading(true);
         setError('');
         setAnswer('');
+        setToken('');
         setSvg(null);
-        onChangeRef.current('');
+        onChangeRef.current('', '');
 
         try {
             const res = await API.get('/captcha', {
@@ -27,6 +29,7 @@ export default function CaptchaBox({ onChange, resetKey }) {
             });
             if (res?.data?.trim()) {
                 setSvg(res.data);
+                setToken(res.headers?.['x-captcha-token'] || '');
             } else {
                 setError('Captcha not available');
             }
@@ -46,7 +49,7 @@ export default function CaptchaBox({ onChange, resetKey }) {
         const val = e.target.value.replace(/\D/g, '').slice(0, 6);
         setAnswer(val);
         setError('');
-        onChangeRef.current(val);
+        onChangeRef.current(val, token);
     };
 
     return (

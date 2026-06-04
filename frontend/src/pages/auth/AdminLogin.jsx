@@ -26,6 +26,7 @@ export default function AdminLogin() {
   } = useForm();
   const [showPw, setShowPw] = useState(false);
   const [captcha, setCaptcha] = useState('');
+  const [captchaToken, setCaptchaToken] = useState('');
   const [captchaError, setCaptchaError] = useState('');
 
   // While auth is resolving
@@ -42,7 +43,7 @@ export default function AdminLogin() {
     }
     setCaptchaError('');
     try {
-      await login({ ...data, captcha, role: 'admin' });
+      await login({ ...data, captcha, captchaToken, role: 'admin' });
       toast.success('Login successful!');
       // Show redirecting screen for 1.2s, then manually navigate
       setTimeout(() => navigate('/admin', { replace: true }), 1200);
@@ -151,8 +152,9 @@ export default function AdminLogin() {
               <Form.Group>
                 <Form.Label>CAPTCHA Verification</Form.Label>
                 <CaptchaBox
-                  onChange={(val) => {
+                  onChange={(val, token) => {
                     setCaptcha(val);
+                    setCaptchaToken(token);
                     if (val) setCaptchaError('');
                   }}
                 />

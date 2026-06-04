@@ -62,6 +62,7 @@ exports.login = catchAsync(async (req, res) => {
   sendTokenCookie(res, token);
   res.json({
     success: true,
+    token,
     user: { id: user.id, name: user.name, email: user.email, role: user.role },
   });
 });

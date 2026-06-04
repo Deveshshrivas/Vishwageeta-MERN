@@ -62,18 +62,23 @@ exports.generate = (_req, res) => {
     fontSize: 52,
   });
 
-  const payload = { text, expiresAt: Date.now() + CAPTCHA_EXPIRY_MS };
+  const token = encrypt({ text, expiresAt: Date.now() + CAPTCHA_EXPIRY_MS });
 
   res
-    .cookie(CAPTCHA_COOKIE, encrypt(payload), cookieOpts(CAPTCHA_EXPIRY_MS))
+    .cookie(CAPTCHA_COOKIE, token, cookieOpts(CAPTCHA_EXPIRY_MS))
+    .set('X-Captcha-Token', token)
     .type('svg')
     .send(svg);
 };
 
 // ── Middleware: verify captcha from req.body.captcha ──────────────────────────
 exports.verifyCaptcha = (req, res, next) => {
-  const { captcha } = req.body;
-  const token = req.cookies?.[CAPTCHA_COOKIE];
+  if (NODE_ENV === 'development' && process.env.DISABLE_CAPTCHA === 'true') {
+    return next();
+  }
+
+  const { captcha, captchaToken } = req.body;
+  const token = req.cookies?.[CAPTCHA_COOKIE] || captchaToken;
 
   if (!captcha)
     return res

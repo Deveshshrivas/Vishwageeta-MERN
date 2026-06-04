@@ -120,8 +120,10 @@ export default function Login() {
   const [regEmail, setRegEmail] = useState('');
 
   const [lCaptcha, setLCaptcha] = useState('');
+  const [lCaptchaToken, setLCaptchaToken] = useState('');
   const [lCaptchaError, setLCaptchaError] = useState('');
   const [rCaptcha, setRCaptcha] = useState('');
+  const [rCaptchaToken, setRCaptchaToken] = useState('');
   const [rCaptchaError, setRCaptchaError] = useState('');
 
   const { remaining: cooldown, start: startCooldown } = useCooldown();
@@ -163,8 +165,10 @@ export default function Login() {
     setForgotSent(false);
     setRegStep('form');
     setLCaptcha('');
+    setLCaptchaToken('');
     setLCaptchaError('');
     setRCaptcha('');
+    setRCaptchaToken('');
     setRCaptchaError('');
     rReset();
     oReset();
@@ -177,7 +181,7 @@ export default function Login() {
     }
     setLCaptchaError('');
     try {
-      await login({ ...data, captcha: lCaptcha, role: 'user' });
+      await login({ ...data, captcha: lCaptcha, captchaToken: lCaptchaToken, role: 'user' });
       toast.success('Welcome back!');
       const planId = sessionStorage.getItem('selectedPlanId');
       const target = planId ? '/membership' : '/portal/dashboard';
@@ -211,6 +215,7 @@ export default function Login() {
         email: data.email,
         name: data.name,
         captcha: rCaptcha,
+        captchaToken: rCaptchaToken,
       });
       toast.success('OTP sent!');
       setRegEmail(data.email);
@@ -348,8 +353,9 @@ export default function Login() {
                             CAPTCHA Verification
                           </Form.Label>
                           <CaptchaBox
-                            onChange={(val) => {
+                            onChange={(val, token) => {
                               setLCaptcha(val);
+                              setLCaptchaToken(token);
                               if (val) setLCaptchaError('');
                             }}
                           />
@@ -566,8 +572,9 @@ export default function Login() {
                             CAPTCHA Verification
                           </Form.Label>
                           <CaptchaBox
-                            onChange={(val) => {
+                            onChange={(val, token) => {
                               setRCaptcha(val);
+                              setRCaptchaToken(token);
                               if (val) setRCaptchaError('');
                             }}
                           />

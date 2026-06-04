@@ -211,7 +211,7 @@ const authSlice = createSlice({
   name: 'auth',
   initialState: {
     user: null,
-    loading: true, // true until first fetchMe resolves
+    loading: true, // true until auth bootstrapping resolves
     serverDown: false,
     error: null,
     submitting: false,
@@ -222,6 +222,10 @@ const authSlice = createSlice({
     },
     clearUser(state) {
       state.user = null;
+    },
+    authChecked(state) {
+      state.loading = false;
+      state.serverDown = false;
     },
   },
   extraReducers: (builder) => {
@@ -333,7 +337,7 @@ const authSlice = createSlice({
   },
 });
 
-export const { clearError, clearUser } = authSlice.actions;
+export const { authChecked, clearError, clearUser } = authSlice.actions;
 
 // Selectors
 export const selectUser = (state) => state.auth.user;

@@ -11,7 +11,7 @@ const UserMembership = sequelize.define(
     // NULL means lifetime — never expires
     end_date: { type: DataTypes.DATEONLY, allowNull: true },
     status: {
-      type: DataTypes.ENUM("active", "expired", "cancelled"),
+      type: DataTypes.ENUM("pending", "active", "expired", "cancelled"),
       allowNull: false,
       defaultValue: "active",
     },

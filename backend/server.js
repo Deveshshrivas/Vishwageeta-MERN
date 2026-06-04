@@ -10,7 +10,9 @@ const { notFound, errorHandler } = require("./middleware/errorHandler");
 
 const app = express();
 
-const allowedOrigins = env.CORS_ORIGINS.split(',');
+const allowedOrigins = env.CORS_ORIGINS.split(",")
+  .map((origin) => origin.trim())
+  .filter(Boolean);
 
 // Middleware
 app.use(
@@ -26,6 +28,7 @@ app.use(
       }
     },
     credentials: true,
+    exposedHeaders: ["X-Captcha-Token"],
   }),
 );
 app.use(express.json());

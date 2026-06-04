@@ -5,12 +5,16 @@ import { ToastContainer } from "react-toastify";
 import Loader from "./components/Loader";
 import AppRoutes from "./routes/AppRoutes";
 import { fetchSiteSettings } from "./features/siteSettings/siteSettings.slice";
-import { fetchMe } from "./features/auth/auth.slice";
+import { authChecked, fetchMe } from "./features/auth/auth.slice";
 
 function AppInner() {
   const dispatch = useDispatch();
   useEffect(() => {
-    dispatch(fetchMe());
+    if (localStorage.getItem("authToken")) {
+      dispatch(fetchMe());
+    } else {
+      dispatch(authChecked());
+    }
     dispatch(fetchSiteSettings());
   }, [dispatch]);
   return (

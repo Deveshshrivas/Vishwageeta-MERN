@@ -28,6 +28,7 @@ const GoogleFormExam = require('./GoogleFormExam');
 // UserProfile (1:1)
 User.hasOne(UserProfile, { foreignKey: 'userId', as: 'userProfile' });
 UserProfile.belongsTo(User, { foreignKey: 'userId', as: 'user' });
+UserProfile.hasMany(UserMembership, { foreignKey: 'userId', sourceKey: 'userId', as: 'subscriptions' });
 
 // UserAddress (1:many)
 User.hasMany(UserAddress, { foreignKey: 'userId', as: 'addresses' });

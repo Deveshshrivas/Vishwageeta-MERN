@@ -3,14 +3,22 @@ import API from '../../utils/api';
 // ── Shared (all roles) ────────────────────────────────────────────────────────
 
 /** POST /auth/login — works for admin and member, captcha + role required */
-export const loginApi = async ({ email, password, captcha, role }) => {
-  const res = await API.post('/auth/login', { email, password, captcha, role });
+export const loginApi = async ({ email, password, captcha, captchaToken, role }) => {
+  const res = await API.post('/auth/login', {
+    email,
+    password,
+    captcha,
+    captchaToken,
+    role,
+  });
+  if (res.data.token) localStorage.setItem('authToken', res.data.token);
   return res.data.user;
 };
 
 /** POST /auth/logout — clears httpOnly cookie for any role */
 export const logoutApi = async () => {
   await API.post('/auth/logout');
+  localStorage.removeItem('authToken');
 };
 
 /** GET /auth/me — returns current authenticated user (any role) */
